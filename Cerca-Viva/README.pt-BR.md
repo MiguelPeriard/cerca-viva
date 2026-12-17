@@ -1,4 +1,4 @@
-﻿<!-- ©Miguel de Sousa Periard. -->
+<!-- ©Miguel de Sousa Periard. -->
 <div align="center">
 
 <p>
@@ -8,8 +8,8 @@
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/cerca-viva-logo.png">
-  <img src="docs/assets/cerca-viva-logo.png" alt="Cerca Viva" width="290">
+  <source media="(prefers-color-scheme: dark)" srcset="Cerca-Viva/docs/assets/cerca-viva-logo.png">
+  <img src="Cerca-Viva/docs/assets/cerca-viva-logo.png" alt="Cerca Viva" width="290">
 </picture>
 
 <p>
@@ -23,8 +23,8 @@
 <br>
 
 <p>
-  <a href="https://celobytes.github.io/Cerca Viva/">
-    <img src="docs/assets/cta-installer-pt.svg" alt="Abrir Instalador Web" width="256">
+  <a href="https://cdn.jsdelivr.net/gh/MiguelPeriard/cerca-viva@main/Cerca-Viva/docs/index.html">
+    <img src="Cerca-Viva/docs/assets/cta-installer-pt.svg" alt="Abrir Instalador Web" width="256">
   </a>
 </p>
 
@@ -58,7 +58,7 @@ Se o objetivo é ter um bloqueador de anúncios silencioso rodando 24/7 na rede 
 ## Como funciona
 
 <p align="center">
-  <img src="docs/assets/architecture-pt.svg" alt="Arquitetura DNS do Cerca Viva" width="720" />
+  <img src="Cerca-Viva/docs/assets/architecture-pt.svg" alt="Arquitetura DNS do Cerca Viva" width="720" />
 </p>
 
 Os dispositivos da rede enviam consultas DNS para o ESP32 na porta `53`. Domínios bloqueados recebem resposta imediata `0.0.0.0` usando um Bloom Filter de 16 KB em RAM apoiado por hashes ordenados de 64 bits no LittleFS. Domínios liberados seguem por DNS-over-HTTPS (DoH) criptografado.
@@ -80,7 +80,7 @@ Os dispositivos da rede enviam consultas DNS para o ESP32 na porta `53`. Domíni
 
 ## Instalação
 
-Os passos 1 a 3 são feitos no computador usando **Google Chrome** ou **Microsoft Edge** em [celobytes.github.io/Cerca Viva](https://celobytes.github.io/Cerca Viva/). Os passos 4 e 5 podem ser feitos pelo celular ou PC.
+Os passos 1 a 3 são feitos no computador usando **Google Chrome** ou **Microsoft Edge** em [miguelperiard.github.io/cerca-viva/Cerca-Viva/docs/](https://cdn.jsdelivr.net/gh/MiguelPeriard/cerca-viva@main/Cerca-Viva/docs/index.html). Os passos 4 e 5 podem ser feitos pelo celular ou PC.
 
 ### 1. Conecte a placa
 
@@ -88,10 +88,10 @@ Plugue seu ESP32 no computador com um **cabo USB de dados**. Cabos feitos apenas
 
 ### 2. Escolha a porta serial
 
-Abra [https://celobytes.github.io/Cerca Viva/](https://celobytes.github.io/Cerca Viva/) no Chrome ou Edge, clique em **Instalar Cerca Viva agora** e selecione a porta da placa, geralmente **`USB JTAG/serial debug unit`** (ESP32-S3/S3/C6) ou **`CP210x` / `CH340`** (ESP32 DevKit clássico).
+Abra [https://cdn.jsdelivr.net/gh/MiguelPeriard/cerca-viva@main/Cerca-Viva/docs/index.html](https://cdn.jsdelivr.net/gh/MiguelPeriard/cerca-viva@main/Cerca-Viva/docs/index.html) no Chrome ou Edge, clique em **Instalar Cerca Viva agora** e selecione a porta da placa, geralmente **`USB JTAG/serial debug unit`** (ESP32-S3/S3/C6) ou **`CP210x` / `CH340`** (ESP32 DevKit clássico).
 
 <p align="center">
-  <img src="docs/assets/port-picker-win.svg" alt="Seleção da porta COM do ESP32 no Chrome ou Edge" width="420" />
+  <img src="Cerca-Viva/docs/assets/port-picker-win.svg" alt="Seleção da porta COM do ESP32 no Chrome ou Edge" width="420" />
 </p>
 
 Se não tiver certeza de qual porta corresponde à placa, desconecte o ESP32, clique em Instalar para ver as portas existentes, feche a janela, reconecte o ESP32 e selecione a nova porta que aparecer (ou confira em *Gerenciador de Dispositivos do Windows → Portas (COM e LPT)*).
@@ -103,7 +103,7 @@ Clique em **Connect**, depois em **Install Cerca Viva**, e aguarde cerca de **15
 ### 4. Configure o Wi-Fi e o IP Fixo
 
 <p align="center">
-  <img src="docs/assets/setup-phone-flow.svg" alt="Configuração do Wi-Fi pelo celular" width="600" />
+  <img src="Cerca-Viva/docs/assets/setup-phone-flow.svg" alt="Configuração do Wi-Fi pelo celular" width="600" />
 </p>
 
 1. Alimente o ESP32 (pode ser um carregador USB comum de celular ou a porta USB do roteador). O LED de status piscará lentamente.
@@ -118,7 +118,7 @@ Clique em **Connect**, depois em **Install Cerca Viva**, e aguarde cerca de **15
 
 ### 5. Aponte o DNS para o Cerca Viva
 
-Substitua `192.168.1.53` abaixo pelo IP Fixo escolhido (DNS porta `53`). Você também pode usar o gerador interativo de IP na página do [Instalador Web](https://celobytes.github.io/Cerca Viva/#dns-guide-section).
+Substitua `192.168.1.53` abaixo pelo IP Fixo escolhido (DNS porta `53`). Você também pode usar o gerador interativo de IP na página do [Instalador Web](https://cdn.jsdelivr.net/gh/MiguelPeriard/cerca-viva@main/Cerca-Viva/docs/index.html#dns-guide-section).
 
 #### Roteador (recomendado, cobre toda a casa)
 
@@ -171,7 +171,7 @@ Alguns roteadores de operadora travam o DNS no DHCP. Nesse caso, configure o DNS
 
 ## Placas compatíveis
 
-Qualquer placa da família ESP32 com **Wi-Fi e pelo menos 4 MB de Flash** (4 MB, 8 MB ou 16 MB) é compatível. O [Instalador Web](https://celobytes.github.io/Cerca Viva/) detecta o chip automaticamente e grava o binário correto.
+Qualquer placa da família ESP32 com **Wi-Fi e pelo menos 4 MB de Flash** (4 MB, 8 MB ou 16 MB) é compatível. O [Instalador Web](https://cdn.jsdelivr.net/gh/MiguelPeriard/cerca-viva@main/Cerca-Viva/docs/index.html) detecta o chip automaticamente e grava o binário correto.
 
 | Família do chip | Exemplos de placas | <kbd>BOOT</kbd> (Reset de fábrica 5s) | LED de status padrão |
 | :--- | :--- | :--- | :--- |
@@ -187,7 +187,7 @@ Qualquer placa da família ESP32 com **Wi-Fi e pelo menos 4 MB de Flash** (4 MB,
 Referência de layout usando uma **ESP32 DevKitC v4**:
 
 <p align="center">
-  <img src="docs/assets/esp32-board.svg" alt="Diagrama da placa ESP32 DevKitC v4" width="420" />
+  <img src="Cerca-Viva/docs/assets/esp32-board.svg" alt="Diagrama da placa ESP32 DevKitC v4" width="420" />
 </p>
 
 1. **Porta Micro-USB:** conecta ao PC com um cabo USB de dados
@@ -234,7 +234,7 @@ Com a placa ligada, segure <kbd>BOOT</kbd> (`GPIO 0` no ESP32/S2/S3, `GPIO 9` no
 
 Apenas o pacote oficial de placas **esp32 by Espressif Systems** é necessário.
 
-1. Abra `AdViva.ino` na **Arduino IDE** (a pasta do sketch precisa se chamar `AdViva`).
+1. Abra `CercaViva.ino` na **Arduino IDE** (a pasta do sketch precisa conter o arquivo `CercaViva.ino`).
 2. Em **Ferramentas (Tools)**, configure:
    - **Board:** seu modelo (`ESP32 Dev Module`, `ESP32C3 Dev Module`, `ESP32S2 Dev Module`, `ESP32S3 Dev Module` ou `ESP32C6 Dev Module`)
    - **USB CDC On Boot:** `Enabled` *(para chips com USB nativo: C3, S2, S3, C6)*
@@ -246,6 +246,7 @@ Apenas o pacote oficial de placas **esp32 by Espressif Systems** é necessário.
 Para recompilar os binários dos 5 chips para o GitHub Pages após alterar o código, execute `build-web-installer.bat` no Windows.
 
 </details>
+
 
 
 

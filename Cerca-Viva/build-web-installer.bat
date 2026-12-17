@@ -1,8 +1,9 @@
-﻿REM ©Miguel de Sousa Periard.
+REM ©Miguel de Sousa Periard.
 @echo off
 setlocal enabledelayedexpansion
 echo === Building Cerca Viva Multi-Board binaries for GitHub Pages ESP Web Tools ===
-set "CLI=%ProgramFiles%\Arduino IDE\resources\app\lib\backend\resources\arduino-cli.exe"
+set "CLI=C:\Users\Miguel\AppData\Local\Programs\Arduino IDE\resources\app\lib\backend\resources\arduino-cli.exe"
+if not exist "%CLI%" set "CLI=%ProgramFiles%\Arduino IDE\resources\app\lib\backend\resources\arduino-cli.exe"
 if not exist "%CLI%" set "CLI=%LOCALAPPDATA%\Programs\Arduino IDE\resources\app\lib\backend\resources\arduino-cli.exe"
 if not exist "%CLI%" (
   echo ERROR: arduino-cli.exe not found. Please install Arduino IDE 2.x.
@@ -15,14 +16,15 @@ if not exist "docs\firmware" mkdir "docs\firmware"
 for /f "delims=" %%F in ('dir /b /s "%LOCALAPPDATA%\Arduino15\packages\esp32\hardware\esp32\*\tools\partitions\boot_app0.bin" 2^>nul') do (
   set "BOOT_APP0=%%F"
 )
+if not defined BOOT_APP0 if exist "%~dp0docs\firmware\esp32\boot_app0.bin" set "BOOT_APP0=%~dp0docs\firmware\esp32\boot_app0.bin"
 if not defined BOOT_APP0 (
   echo ERROR: boot_app0.bin not found in Arduino15 esp32 core.
   pause
   exit /b 1
 )
 
-REM Stage sketch into a folder named AdBlock so arduino-cli works regardless of repo folder name
-set "STAGE_DIR=%TEMP%\cercaviva_stage\AdBlock"
+REM Stage sketch into a folder named CercaViva so arduino-cli builds the Cerca Viva firmware
+set "STAGE_DIR=%TEMP%\cercaviva_stage\CercaViva"
 if exist "%STAGE_DIR%" rmdir /S /Q "%STAGE_DIR%"
 mkdir "%STAGE_DIR%"
 copy /Y "%~dp0*.ino" "%STAGE_DIR%\" >nul
@@ -71,9 +73,9 @@ if errorlevel 1 (
   exit /b 1
 )
 
-copy /Y "%OUT_DIR%\AdBlock.ino.bootloader.bin" "docs\firmware\%TARGET%\bootloader.bin" >nul
-copy /Y "%OUT_DIR%\AdBlock.ino.partitions.bin" "docs\firmware\%TARGET%\partitions.bin" >nul
-copy /Y "%OUT_DIR%\AdBlock.ino.bin" "docs\firmware\%TARGET%\cercaviva.bin" >nul
+copy /Y "%OUT_DIR%\CercaViva.ino.bootloader.bin" "docs\firmware\%TARGET%\bootloader.bin" >nul
+copy /Y "%OUT_DIR%\CercaViva.ino.partitions.bin" "docs\firmware\%TARGET%\partitions.bin" >nul
+copy /Y "%OUT_DIR%\CercaViva.ino.bin" "docs\firmware\%TARGET%\cercaviva.bin" >nul
 copy /Y "%BOOT_APP0%" "docs\firmware\%TARGET%\boot_app0.bin" >nul
 
 rmdir /S /Q "%OUT_DIR%"
