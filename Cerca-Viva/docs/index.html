@@ -1,10 +1,10 @@
-<!-- Â©Miguel de Sousa Periard. -->
+<!-- ©Miguel de Sousa Periard. -->
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
-<title>Cerca Viva â€” Instalador Web ESP32 / Web Installer</title>
+<title>Cerca Viva — Instalador Web ESP32 / Web Installer</title>
 <link rel="icon" type="image/svg+xml" href="assets/cerca-viva-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -71,8 +71,8 @@
   --err-text:#f89b9b;
   --flash-bg:rgba(59,130,246,.12);
   --flash-border:rgba(96,165,250,.32);
-  --done-bg:rgba(74,222,128,.11);
-  --done-border:rgba(107,192,116,.38);
+  --done-bg:rgba(96,165,250,.12);
+  --done-border:rgba(96,165,250,.38);
   --shadow:0 1px 2px rgba(0,0,0,.28),0 8px 24px rgba(0,0,0,.22);
   --shadow-lg:0 4px 12px rgba(0,0,0,.35),0 20px 48px rgba(0,0,0,.38);
   --topbar-bg:rgba(6,21,37,.84);
@@ -355,7 +355,7 @@ details.acc summary{
 details.acc summary:hover{background:var(--surface-2)}
 details.acc summary::-webkit-details-marker{display:none}
 details.acc summary::after{content:"+";font-size:18px;font-weight:600;color:var(--muted)}
-details.acc[open] summary::after{content:"âˆ’"}
+details.acc[open] summary::after{content:"×"}
 .acc-body{padding:18px;border-top:1px solid var(--border);font-size:14px;color:var(--muted)}
 
 .feat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
@@ -406,7 +406,7 @@ footer{text-align:center;color:var(--muted);font-size:13px;margin-top:40px;paddi
 
 .toast{
   position:fixed;bottom:22px;left:50%;transform:translateX(-50%) translateY(16px);opacity:0;pointer-events:none;
-  background:#0A2A4D;color:#EEF6FF;border:1px solid rgba(107,192,116,.3);padding:9px 16px;border-radius:10px;font-size:13px;font-weight:600;
+  background:#0A2A4D;color:#EEF6FF;border:1px solid rgba(96,165,250,.3);padding:9px 16px;border-radius:10px;font-size:13px;font-weight:600;
   box-shadow:0 10px 26px rgba(0,0,0,.25);transition:.2s all;z-index:50
 }
 .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
@@ -439,7 +439,7 @@ footer{text-align:center;color:var(--muted);font-size:13px;margin-top:40px;paddi
 <main class="wrap">
   <!-- OPEN EDITORIAL HERO + ELEVATED INSTALLER -->
   <section class="hero">
-    <h1 id="t-hero-title">Bloqueie anÃºncios na rede toda com um ESP32</h1>
+    <h1 id="t-hero-title">Bloqueie anúncios na rede toda com um ESP32</h1>
     <p class="hero-desc" id="t-hero-sub">Grave em qualquer placa ESP32 com Wi-Fi (4 MB+ Flash) direto pelo Chrome ou Edge em 15 segundos. Depois, configure o Wi-Fi pelo celular e deixe rodando na porta USB do roteador.</p>
 
     <div class="installer-box">
@@ -474,16 +474,16 @@ footer{text-align:center;color:var(--muted);font-size:13px;margin-top:40px;paddi
 
             <!-- Friendly Mobile Experience -->
             <span slot="unsupported" class="mobile-card">
-              <strong id="t-mob-t">VocÃª estÃ¡ no celular (ideal para o Passo 4)</strong>
-              <p id="t-mob-d">A gravaÃ§Ã£o na placa (Passos 1 a 3) precisa ser feita no Chrome ou Edge em um computador com cabo USB. Depois de gravar, volte aqui no celular para configurar o Wi-Fi.</p>
+              <strong id="t-mob-t">Você está no celular (ideal para o Passo 4)</strong>
+              <p id="t-mob-d">A gravação na placa (Passos 1 a 3) precisa ser feita no Chrome ou Edge em um computador com cabo USB. Depois de gravar, volte aqui no celular para configurar o Wi-Fi.</p>
               <div class="mob-actions">
                 <button type="button" class="btn-soft" onclick="copyText('https://miguelperiard.github.io/cerca-viva/Cerca-Viva/docs/index.html')" id="t-mob-copy">Copiar link para abrir no PC</button>
-                <a class="btn-primary-sm" href="#step4-section" id="t-mob-go">JÃ¡ gravei: ir para o Passo 4</a>
+                <a class="btn-primary-sm" href="#step4-section" id="t-mob-go">Já gravei: ir para o Passo 4</a>
               </div>
             </span>
 
             <span slot="not-allowed" class="mobile-card">
-              <strong id="t-notall-t">PÃ¡gina precisa estar em HTTPS</strong>
+              <strong id="t-notall-t">Página precisa estar em HTTPS</strong>
               <p id="t-notall">Abra este instalador pelo link seguro HTTPS (GitHub Pages) para liberar a porta USB do navegador.</p>
             </span>
           </esp-web-install-button>
@@ -503,7 +503,7 @@ footer{text-align:center;color:var(--muted);font-size:13px;margin-top:40px;paddi
         <div class="st-left">
           <span class="st-dot" aria-hidden="true"></span>
           <div class="st-txt">
-            <strong id="st-badge">Aguardando conexÃ£o:</strong>
+            <strong id="st-badge">Aguardando conexão:</strong>
             <span id="st-desc">Plugue um cabo USB de dados no computador e clique em Instalar no ESP32.</span>
           </div>
         </div>
@@ -516,7 +516,7 @@ footer{text-align:center;color:var(--muted);font-size:13px;margin-top:40px;paddi
   <section class="sec">
     <div class="sec-head">
       <h2 id="t-prev-title">Painel embarcado direto no ESP32</h2>
-      <p id="t-prev-sub">Interface web leve rodando na prÃ³pria placa para acompanhar bloqueios, dispositivos da rede e controle parental em modo claro ou escuro.</p>
+      <p id="t-prev-sub">Interface web leve rodando na própria placa para acompanhar bloqueios, dispositivos da rede e controle parental em modo claro ou escuro.</p>
     </div>
     <div class="mock-frame">
       <div class="mock-chrome">
@@ -533,8 +533,8 @@ footer{text-align:center;color:var(--muted);font-size:13px;margin-top:40px;paddi
           <div style="display:flex;align-items:center;gap:12px">
             <img src="assets/cerca-viva-icon.png" alt="" style="width:32px;height:32px">
             <div>
-              <div style="font-weight:700;font-size:14.5px" id="t-prev-h">ProteÃ§Ã£o ativa na rede local</div>
-              <div style="font-size:12.5px;color:var(--muted)" id="t-prev-s">14.280 anÃºncios e rastreadores bloqueados em 9 dispositivos</div>
+              <div style="font-weight:700;font-size:14.5px" id="t-prev-h">Proteção ativa na rede local</div>
+              <div style="font-size:12.5px;color:var(--muted)" id="t-prev-s">14.280 anúncios e rastreadores bloqueados em 9 dispositivos</div>
             </div>
           </div>
           <span class="code">ESP32 DevKitC v4 &middot; 4 MB</span>
@@ -542,12 +542,12 @@ footer{text-align:center;color:var(--muted);font-size:13px;margin-top:40px;paddi
         <div class="mock-kpis">
           <div class="mock-kpi"><small id="t-pk1">Consultas DNS</small><strong>62.410</strong></div>
           <div class="mock-kpi"><small id="t-pk2">Bloqueados</small><strong style="color:var(--danger)">22,9%</strong></div>
-          <div class="mock-kpi"><small id="t-pk3">LatÃªncia mÃ©dia</small><strong style="color:var(--accent-ink)">1,2 ms</strong></div>
-          <div class="mock-kpi"><small id="t-pk4">DomÃ­nios em hash</small><strong>96.000+</strong></div>
+          <div class="mock-kpi"><small id="t-pk3">Latência média</small><strong style="color:var(--accent-ink)">1,2 ms</strong></div>
+          <div class="mock-kpi"><small id="t-pk4">Domínios em hash</small><strong>96.000+</strong></div>
         </div>
         <div class="mock-chart-box">
           <div class="mock-chart-head">
-            <span id="t-prev-chart">Consultas nas Ãºltimas 24h</span>
+            <span id="t-prev-chart">Consultas nas últimas 24h</span>
             <div class="mock-legend">
               <span class="ml-item"><span class="ml-sw" style="background:var(--primary-light)"></span><span id="t-leg-ok">Permitidas</span></span>
               <span class="ml-item"><span class="ml-sw" style="background:var(--danger)"></span><span id="t-leg-blk">Bloqueadas</span></span>
@@ -595,8 +595,8 @@ footer{text-align:center;color:var(--muted);font-size:13px;margin-top:40px;paddi
   <!-- COMPATIBILITY SECTION (OPEN) -->
   <section class="sec">
     <div class="sec-head">
-      <h2 id="t-comp-title">Placas compatÃ­veis</h2>
-      <p id="t-comp-sub">Funciona em qualquer placa da famÃ­lia ESP32 com Wi-Fi e pelo menos 4 MB de Flash. O instalador detecta o chip conectado e envia o binÃ¡rio certo.</p>
+      <h2 id="t-comp-title">Placas compatíveis</h2>
+      <p id="t-comp-sub">Funciona em qualquer placa da família ESP32 com Wi-Fi e pelo menos 4 MB de Flash. O instalador detecta o chip conectado e envia o binário certo.</p>
     </div>
 
     <div class="chip-list">
@@ -609,30 +609,30 @@ footer{text-align:center;color:var(--muted);font-size:13px;margin-top:40px;paddi
 
     <div class="compat-grid">
       <div class="board-figure">
-        <div class="board-stage" aria-label="ESP32 DevKitC v4 em orientaÃ§Ã£o vertical com componentes identificados">
-          <img src="assets/esp32-board.svg" alt="Placa ESP32 DevKitC v4 em pÃ©">
-          <span class="board-marker m1" title="Porta Micro-USB para energia e gravaÃ§Ã£o">1</span>
+        <div class="board-stage" aria-label="ESP32 DevKitC v4 em orientação vertical com componentes identificados">
+          <img src="assets/esp32-board.svg" alt="Placa ESP32 DevKitC v4 em pé">
+          <span class="board-marker m1" title="Porta Micro-USB para energia e gravação">1</span>
           <span class="board-marker m2" title="Antena Wi-Fi 2.4 GHz">2</span>
-          <span class="board-marker m3" title="BotÃ£o BOOT GPIO 0">3</span>
-          <span class="board-marker m4" title="BotÃ£o EN / RST">4</span>
-          <span class="board-marker m5" title="MÃ³dulo ESP32-WROOM">5</span>
-          <span class="board-marker m6" title="Regulador de tensÃ£o">6</span>
+          <span class="board-marker m3" title="Botão BOOT GPIO 0">3</span>
+          <span class="board-marker m4" title="Botão EN / RST">4</span>
+          <span class="board-marker m5" title="Módulo ESP32-WROOM">5</span>
+          <span class="board-marker m6" title="Regulador de tensão">6</span>
           <span class="board-marker m7" title="LED de status GPIO 2">7</span>
         </div>
       </div>
       <div>
         <ul class="legend-list">
-          <li class="legend-item"><span class="l-num">1</span><span id="t-leg-1">Porta Micro-USB: energia e gravaÃ§Ã£o</span></li>
+          <li class="legend-item"><span class="l-num">1</span><span id="t-leg-1">Porta Micro-USB: energia e gravação</span></li>
           <li class="legend-item"><span class="l-num">2</span><span id="t-leg-2">Antena Wi-Fi 2.4 GHz integrada</span></li>
-          <li class="legend-item"><span class="l-num">3</span><span id="t-leg-3">BotÃ£o BOOT / GPIO 0</span></li>
-          <li class="legend-item"><span class="l-num">4</span><span id="t-leg-4">BotÃ£o EN / RST: reiniciar placa</span></li>
-          <li class="legend-item"><span class="l-num">5</span><span id="t-leg-5">MÃ³dulo ESP32-WROOM</span></li>
-          <li class="legend-item"><span class="l-num">6</span><span id="t-leg-6">Regulador de tensÃ£o</span></li>
+          <li class="legend-item"><span class="l-num">3</span><span id="t-leg-3">Botão BOOT / GPIO 0</span></li>
+          <li class="legend-item"><span class="l-num">4</span><span id="t-leg-4">Botão EN / RST: reiniciar placa</span></li>
+          <li class="legend-item"><span class="l-num">5</span><span id="t-leg-5">Módulo ESP32-WROOM</span></li>
+          <li class="legend-item"><span class="l-num">6</span><span id="t-leg-6">Regulador de tensão</span></li>
           <li class="legend-item"><span class="l-num">7</span><span id="t-leg-7">LED de status GPIO 2</span></li>
         </ul>
         <div class="check-box">
-          <strong id="t-flash-chk-t">Requisitos mÃ­nimos de hardware</strong>
-          <span id="t-flash-chk-d">Qualquer placa da famÃ­lia <strong>ESP32 com Wi-Fi e 4 MB ou mais de Flash</strong> (4 MB, 8 MB ou 16 MB). NÃ£o compatÃ­vel com ESP8266, ESP32-H2 (sem Wi-Fi) ou mÃ³dulos de 2 MB. O diagrama acima mostra uma ESP32 DevKitC v4 como referÃªncia.</span>
+          <strong id="t-flash-chk-t">Requisitos mínimos de hardware</strong>
+          <span id="t-flash-chk-d">Qualquer placa da família <strong>ESP32 com Wi-Fi e 4 MB ou mais de Flash</strong> (4 MB, 8 MB ou 16 MB). Não compatível com ESP8266, ESP32-H2 (sem Wi-Fi) ou módulos de 2 MB. O diagrama acima mostra uma ESP32 DevKitC v4 como referência.</span>
         </div>
       </div>
     </div>
@@ -643,13 +643,13 @@ footer{text-align:center;color:var(--muted);font-size:13px;margin-top:40px;paddi
     <summary id="t-port-acc-sum">Como identificar a porta certa no Windows (e o que fazer se der erro)</summary>
     <div class="acc-body">
       <div class="port-guide-grid">
-        <img src="assets/port-picker-win.svg" alt="Exemplo de seleÃ§Ã£o da porta COM do ESP32-S3">
+        <img src="assets/port-picker-win.svg" alt="Exemplo de seleção da porta COM do ESP32-S3">
         <div>
-          <p id="t-port-g1">Quando clicar em instalar, o navegador pode listar portas Bluetooth ou de sistema. Escolha a porta da sua placa, geralmente <span class="code">USB JTAG/serial debug unit</span> (ESP32-S3/C6) ou <span class="code">CP210x / CH340</span> (ESP32 DevKit padrÃ£o), e clique em <strong>Conectar</strong>.</p>
+          <p id="t-port-g1">Quando clicar em instalar, o navegador pode listar portas Bluetooth ou de sistema. Escolha a porta da sua placa, geralmente <span class="code">USB JTAG/serial debug unit</span> (ESP32-S3/C6) ou <span class="code">CP210x / CH340</span> (ESP32 DevKit padrão), e clique em <strong>Conectar</strong>.</p>
           <ul class="list-clean">
-            <li id="t-port-g2"><strong>Na dÃºvida:</strong> desconecte o cabo, clique em Instalar para ver as portas existentes, feche, plugue o cabo de novo e escolha a <strong>porta nova que apareceu</strong>.</li>
-            <li id="t-port-g3"><strong>Gerenciador de Dispositivos:</strong> aperte Windows + X â†’ <em>Gerenciador de Dispositivos</em> â†’ abra <strong>Portas (COM e LPT)</strong> e confira se aparece <em>USB JTAG/serial</em>, <em>CP210x</em> ou <em>CH340</em>.</li>
-            <li id="t-port-g4"><strong>Se nÃ£o abrir a porta:</strong> feche Arduino IDE ou Monitor Serial, troque para outro cabo USB de dados (cabos sÃ³ de carga nÃ£o funcionam) ou teste outra porta USB.</li>
+            <li id="t-port-g2"><strong>Na dúvida:</strong> desconecte o cabo, clique em Instalar para ver as portas existentes, feche, plugue o cabo de novo e escolha a <strong>porta nova que apareceu</strong>.</li>
+            <li id="t-port-g3"><strong>Gerenciador de Dispositivos:</strong> aperte Windows + X → <em>Gerenciador de Dispositivos</em> → abra <strong>Portas (COM e LPT)</strong> e confira se aparece <em>USB JTAG/serial</em>, <em>CP210x</em> ou <em>CH340</em>.</li>
+            <li id="t-port-g4"><strong>Se não abrir a porta:</strong> feche Arduino IDE ou Monitor Serial, troque para outro cabo USB de dados (cabos só de carga não funcionam) ou teste outra porta USB.</li>
           </ul>
         </div>
       </div>
@@ -660,40 +660,40 @@ footer{text-align:center;color:var(--muted);font-size:13px;margin-top:40px;paddi
   <section class="sec" id="step4-section">
     <div class="sec-head">
       <h2 id="t-step4-title">Passo 4: Configure o Wi-Fi pelo celular</h2>
-      <p id="t-step4-sub">Terminou de gravar no computador? Agora vocÃª jÃ¡ pode ligar o ESP32 em um carregador USB comum ou na porta USB do roteador e concluir tudo pelo celular.</p>
+      <p id="t-step4-sub">Terminou de gravar no computador? Agora você já pode ligar o ESP32 em um carregador USB comum ou na porta USB do roteador e concluir tudo pelo celular.</p>
     </div>
 
-    <img src="assets/setup-phone-flow-blue.svg" alt="Fluxo azul de configuraÃ§Ã£o Wi-Fi no celular" class="setup-banner-img">
+    <img src="assets/setup-phone-flow-blue.svg" alt="Fluxo azul de configuração Wi-Fi no celular" class="setup-banner-img">
 
     <div class="mini-steps">
       <div class="ms-card">
         <h3 id="t-m1-t">4.1 Conecte no Wi-Fi da placa</h3>
-        <p id="t-m1-d">Abra o Wi-Fi do celular e entre na rede <span class="copy-wrap"><span class="code">Cerca Viva-Setup</span><button type="button" class="copy-btn" onclick="copyText('Cerca Viva-Setup')" data-copy-lbl>Copiar</button></span>. Ela nÃ£o pede senha inicial.</p>
+        <p id="t-m1-d">Abra o Wi-Fi do celular e entre na rede <span class="copy-wrap"><span class="code">Cerca Viva-Setup</span><button type="button" class="copy-btn" onclick="copyText('Cerca Viva-Setup')" data-copy-lbl>Copiar</button></span>. Ela não pede senha inicial.</p>
       </div>
       <div class="ms-card">
-        <h3 id="t-m2-t">4.2 Abra o endereÃ§o no navegador</h3>
-        <p id="t-m2-d">No Chrome ou Safari, abra <span class="copy-wrap"><span class="code">http://192.168.4.1</span><button type="button" class="copy-btn" onclick="copyText('http://192.168.4.1')" data-copy-lbl>Copiar</button></span> (porta HTTP padrÃ£o <strong>80</strong>) e crie seu usuÃ¡rio e senha.</p>
+        <h3 id="t-m2-t">4.2 Abra o endereço no navegador</h3>
+        <p id="t-m2-d">No Chrome ou Safari, abra <span class="copy-wrap"><span class="code">http://192.168.4.1</span><button type="button" class="copy-btn" onclick="copyText('http://192.168.4.1')" data-copy-lbl>Copiar</button></span> (porta HTTP padrão <strong>80</strong>) e crie seu usuário e senha.</p>
       </div>
       <div class="ms-card">
         <h3 id="t-m3-t">4.3 Escolha o Wi-Fi da casa + IP Fixo</h3>
-        <p id="t-m3-d">Escolha seu Wi-Fi <strong>2.4 GHz</strong> (ESP32 nÃ£o enxerga 5 GHz), digite a senha e ative <strong>Usar IP Fixo (EstÃ¡tico)</strong> â€” ex.: <span class="copy-wrap"><span class="code">192.168.1.53</span><button type="button" class="copy-btn" onclick="copyText('192.168.1.53')" data-copy-lbl>Copiar</button></span>.</p>
+        <p id="t-m3-d">Escolha seu Wi-Fi <strong>2.4 GHz</strong> (ESP32 não enxerga 5 GHz), digite a senha e ative <strong>Usar IP Fixo (Estático)</strong> — ex.: <span class="copy-wrap"><span class="code">192.168.1.53</span><button type="button" class="copy-btn" onclick="copyText('192.168.1.53')" data-copy-lbl>Copiar</button></span>.</p>
       </div>
       <div class="ms-card">
         <h3 id="t-m4-t">4.4 Ative na casa inteira (DNS Porta 53)</h3>
-        <p id="t-m4-d">Anote o IP final do Cerca Viva e coloque esse nÃºmero como <strong>DNS PrimÃ¡rio (Porta 53)</strong> no seu roteador (ou direto no Wi-Fi do celular/PC/TV).</p>
+        <p id="t-m4-d">Anote o IP final do Cerca Viva e coloque esse número como <strong>DNS Primário (Porta 53)</strong> no seu roteador (ou direto no Wi-Fi do celular/PC/TV).</p>
       </div>
     </div>
 
     <div class="ip-fixo-box">
-      <strong id="t-ipf-t">Por que Ã© muito importante ativar o IP Fixo (EstÃ¡tico)?</strong>
-      <p id="t-ipf-d">No modo automÃ¡tico (DHCP), se faltar luz ou o roteador reiniciar ele pode entregar outro IP para o ESP32 â€” e os aparelhos da casa perdem o DNS atÃ© vocÃª reconfigurar tudo. Com o <strong>IP Fixo ativado</strong>, o Cerca Viva mantÃ©m sempre o mesmo endereÃ§o (como <span class="code">192.168.1.53</span>) rodando 24/7 sem falhas.</p>
+      <strong id="t-ipf-t">Por que é muito importante ativar o IP Fixo (Estático)?</strong>
+      <p id="t-ipf-d">No modo automático (DHCP), se faltar luz ou o roteador reiniciar ele pode entregar outro IP para o ESP32 — e os aparelhos da casa perdem o DNS até você reconfigurar tudo. Com o <strong>IP Fixo ativado</strong>, o Cerca Viva mantém sempre o mesmo endereço (como <span class="code">192.168.1.53</span>) rodando 24/7 sem falhas.</p>
     </div>
   </section>
 
   <!-- STEP 5: INTERACTIVE DNS SETUP GUIDE (ROUTER / WINDOWS / ANDROID / IPHONE / SMART TV) -->
   <section class="card" id="dns-guide-section">
     <div class="card-title" id="t-dg-title">Passo 5: Ative o bloqueio nos aparelhos (Guia Interativo)</div>
-    <p class="card-sub" id="t-dg-sub">Digite o IP que apareceu no painel do Cerca Viva e escolha onde vocÃª quer configurar (se colocar no Roteador, jÃ¡ protege a casa inteira de uma vez):</p>
+    <p class="card-sub" id="t-dg-sub">Digite o IP que apareceu no painel do Cerca Viva e escolha onde você quer configurar (se colocar no Roteador, já protege a casa inteira de uma vez):</p>
 
     <div class="ip-toolbar">
       <label for="dns-ip-input" id="t-dg-iplbl">Seu IP do Cerca Viva (Porta 53):</label>
@@ -715,56 +715,56 @@ footer{text-align:center;color:var(--muted);font-size:13px;margin-top:40px;paddi
     <div class="dns-pane active" id="dp-router">
       <h3 id="t-dr-h">Configurar no Roteador (protege todos os celulares, PCs e TVs automaticamente)</h3>
       <ol class="dns-steps">
-        <li><span class="ds-n">1</span><span id="t-dr-1">Abra o painel do seu roteador no navegador â€” geralmente <span class="code">http://192.168.1.1</span> ou <span class="code">http://192.168.0.1</span> (o endereÃ§o e a senha ficam na etiqueta embaixo do roteador).</span></li>
-        <li><span class="ds-n">2</span><span id="t-dr-2">Entre em <strong>Rede / LAN â†’ Servidor DHCP</strong> (em alguns roteadores aparece como <em>ConfiguraÃ§Ãµes de LAN</em> ou <em>DHCP</em>).</span></li>
-        <li><span class="ds-n">3</span><span id="t-dr-3">No campo <strong>DNS PrimÃ¡rio</strong>, coloque <span class="code dyn-ip">192.168.1.53</span> (Porta 53). Deixe o <strong>DNS SecundÃ¡rio em branco</strong> (ou repita <span class="code dyn-ip">192.168.1.53</span>) para nenhum anÃºncio vazar.</span></li>
+        <li><span class="ds-n">1</span><span id="t-dr-1">Abra o painel do seu roteador no navegador — geralmente <span class="code">http://192.168.1.1</span> ou <span class="code">http://192.168.0.1</span> (o endereço e a senha ficam na etiqueta embaixo do roteador).</span></li>
+        <li><span class="ds-n">2</span><span id="t-dr-2">Entre em <strong>Rede / LAN → Servidor DHCP</strong> (em alguns roteadores aparece como <em>Configurações de LAN</em> ou <em>DHCP</em>).</span></li>
+        <li><span class="ds-n">3</span><span id="t-dr-3">No campo <strong>DNS Primário</strong>, coloque <span class="code dyn-ip">192.168.1.53</span> (Porta 53). Deixe o <strong>DNS Secundário em branco</strong> (ou repita <span class="code dyn-ip">192.168.1.53</span>) para nenhum anúncio vazar.</span></li>
         <li><span class="ds-n">4</span><span id="t-dr-4">Clique em <strong>Salvar</strong> e desconecte/reconecte o Wi-Fi dos aparelhos (ou reinicie o roteador). Pronto!</span></li>
       </ol>
-      <div class="dns-tip" id="t-dr-tip"><strong>Dica para leigos:</strong> alguns roteadores de operadora bloqueiam a troca do DNS. Se o seu nÃ£o deixar alterar, use as abas ao lado para colocar direto no Windows, Android, iPhone ou Smart TV!</div>
+      <div class="dns-tip" id="t-dr-tip"><strong>Dica para leigos:</strong> alguns roteadores de operadora bloqueiam a troca do DNS. Se o seu não deixar alterar, use as abas ao lado para colocar direto no Windows, Android, iPhone ou Smart TV!</div>
     </div>
 
     <!-- Pane: Windows -->
     <div class="dns-pane" id="dp-windows">
       <h3 id="t-dw-h">Configurar no Windows 10 / 11</h3>
       <ol class="dns-steps">
-        <li><span class="ds-n">1</span><span id="t-dw-1">Aperte a tecla Windows, abra <strong>ConfiguraÃ§Ãµes â†’ Rede e Internet â†’ Wi-Fi</strong> (ou <strong>Ethernet</strong> se usar cabo) e clique em <strong>Propriedades</strong> da sua rede.</span></li>
-        <li><span class="ds-n">2</span><span id="t-dw-2">Em <strong>AtribuiÃ§Ã£o de servidor DNS</strong>, clique em <strong>Editar</strong>, mude de <em>AutomÃ¡tico</em> para <strong>Manual</strong> e ligue a chave <strong>IPv4</strong>.</span></li>
+        <li><span class="ds-n">1</span><span id="t-dw-1">Aperte a tecla Windows, abra <strong>Configurações → Rede e Internet → Wi-Fi</strong> (ou <strong>Ethernet</strong> se usar cabo) e clique em <strong>Propriedades</strong> da sua rede.</span></li>
+        <li><span class="ds-n">2</span><span id="t-dw-2">Em <strong>Atribuição de servidor DNS</strong>, clique em <strong>Editar</strong>, mude de <em>Automático</em> para <strong>Manual</strong> e ligue a chave <strong>IPv4</strong>.</span></li>
         <li><span class="ds-n">3</span><span id="t-dw-3">Em <strong>DNS preferencial</strong>, digite <span class="code dyn-ip">192.168.1.53</span>, deixe o DNS alternativo vazio e clique em <strong>Salvar</strong>.</span></li>
       </ol>
-      <div class="dns-tip" id="t-dw-tip"><strong>Dica do navegador:</strong> no Chrome/Edge, abra <em>ConfiguraÃ§Ãµes â†’ Privacidade e seguranÃ§a â†’ SeguranÃ§a</em> e confira se "Usar DNS seguro" estÃ¡ usando o provedor do sistema (ou desligado), senÃ£o o navegador pula o bloqueador.</div>
+      <div class="dns-tip" id="t-dw-tip"><strong>Dica do navegador:</strong> no Chrome/Edge, abra <em>Configurações → Privacidade e segurança → Segurança</em> e confira se "Usar DNS seguro" está usando o provedor do sistema (ou desligado), senão o navegador pula o bloqueador.</div>
     </div>
 
     <!-- Pane: Android -->
     <div class="dns-pane" id="dp-android">
       <h3 id="t-da-h">Configurar no Celular Android</h3>
       <ol class="dns-steps">
-        <li><span class="ds-n">1</span><span id="t-da-1">Abra <strong>ConfiguraÃ§Ãµes â†’ Wi-Fi</strong>, toque na engrenagem ao lado da sua rede Wi-Fi e depois no Ã­cone de <strong>lÃ¡pis (Editar)</strong>.</span></li>
-        <li><span class="ds-n">2</span><span id="t-da-2">Toque em <strong>OpÃ§Ãµes avanÃ§adas</strong> e mude <strong>ConfiguraÃ§Ãµes de IP</strong> de <em>DHCP</em> para <strong>EstÃ¡tico</strong>.</span></li>
-        <li><span class="ds-n">3</span><span id="t-da-3">Role atÃ© <strong>DNS 1</strong>, apague o nÃºmero antigo e digite <span class="code dyn-ip">192.168.1.53</span>. Apague o <strong>DNS 2</strong> (ou repita <span class="code dyn-ip">192.168.1.53</span>) e toque em <strong>Salvar</strong>.</span></li>
+        <li><span class="ds-n">1</span><span id="t-da-1">Abra <strong>Configurações → Wi-Fi</strong>, toque na engrenagem ao lado da sua rede Wi-Fi e depois no ícone de <strong>lápis (Editar)</strong>.</span></li>
+        <li><span class="ds-n">2</span><span id="t-da-2">Toque em <strong>Opções avançadas</strong> e mude <strong>Configurações de IP</strong> de <em>DHCP</em> para <strong>Estático</strong>.</span></li>
+        <li><span class="ds-n">3</span><span id="t-da-3">Role até <strong>DNS 1</strong>, apague o número antigo e digite <span class="code dyn-ip">192.168.1.53</span>. Apague o <strong>DNS 2</strong> (ou repita <span class="code dyn-ip">192.168.1.53</span>) e toque em <strong>Salvar</strong>.</span></li>
       </ol>
-      <div class="dns-tip" id="t-da-tip"><strong>Importante no Android:</strong> vÃ¡ em <em>ConfiguraÃ§Ãµes â†’ Rede e Internet â†’ DNS Privado</em> e deixe em <strong>Desativado</strong> (ou AutomÃ¡tico). Se estiver configurado para outro provedor (ex.: dns.google), o celular ignora o Cerca Viva.</div>
+      <div class="dns-tip" id="t-da-tip"><strong>Importante no Android:</strong> vá em <em>Configurações → Rede e Internet → DNS Privado</em> e deixe em <strong>Desativado</strong> (ou Automático). Se estiver configurado para outro provedor (ex.: dns.google), o celular ignora o Cerca Viva.</div>
     </div>
 
     <!-- Pane: iOS -->
     <div class="dns-pane" id="dp-ios">
       <h3 id="t-di-h">Configurar no iPhone / iPad (iOS)</h3>
       <ol class="dns-steps">
-        <li><span class="ds-n">1</span><span id="t-di-1">Abra <strong>Ajustes â†’ Wi-Fi</strong> e toque no Ã­cone azul <strong>(i)</strong> ao lado da rede da sua casa.</span></li>
-        <li><span class="ds-n">2</span><span id="t-di-2">Role atÃ© <strong>Configurar DNS</strong> e mude de <em>AutomÃ¡tico</em> para <strong>Manual</strong>.</span></li>
-        <li><span class="ds-n">3</span><span id="t-di-3">Toque no botÃ£o vermelho <strong>âˆ’</strong> para apagar os IPs antigos, toque em <strong>Adicionar Servidor</strong>, digite <span class="code dyn-ip">192.168.1.53</span> e toque em <strong>Salvar</strong>.</span></li>
+        <li><span class="ds-n">1</span><span id="t-di-1">Abra <strong>Ajustes → Wi-Fi</strong> e toque no ícone azul <strong>(i)</strong> ao lado da rede da sua casa.</span></li>
+        <li><span class="ds-n">2</span><span id="t-di-2">Role até <strong>Configurar DNS</strong> e mude de <em>Automático</em> para <strong>Manual</strong>.</span></li>
+        <li><span class="ds-n">3</span><span id="t-di-3">Toque no botão vermelho <strong>×</strong> para apagar os IPs antigos, toque em <strong>Adicionar Servidor</strong>, digite <span class="code dyn-ip">192.168.1.53</span> e toque em <strong>Salvar</strong>.</span></li>
       </ol>
-      <div class="dns-tip" id="t-di-tip"><strong>Tudo certo no iPhone!</strong> Se tiver iCloud Private Relay ativado no Safari, alguns anÃºncios dentro do Safari podem passar por ele; nos apps e demais sites o bloqueio jÃ¡ funciona na hora.</div>
+      <div class="dns-tip" id="t-di-tip"><strong>Tudo certo no iPhone!</strong> Se tiver iCloud Private Relay ativado no Safari, alguns anúncios dentro do Safari podem passar por ele; nos apps e demais sites o bloqueio já funciona na hora.</div>
     </div>
 
     <!-- Pane: Smart TV -->
     <div class="dns-pane" id="dp-tv">
       <h3 id="t-dt-h">Configurar na Smart TV (Samsung / LG / Android TV)</h3>
       <ol class="dns-steps">
-        <li><span class="ds-n">1</span><span id="t-dt-1">Abra <strong>ConfiguraÃ§Ãµes â†’ Geral â†’ Rede â†’ Status da Rede â†’ ConfiguraÃ§Ãµes IP</strong> (o nome varia pouco entre marcas).</span></li>
-        <li><span class="ds-n">2</span><span id="t-dt-2">Mude <strong>ConfiguraÃ§Ã£o DNS</strong> de <em>Obter automaticamente</em> para <strong>Digitar manualmente</strong>.</span></li>
+        <li><span class="ds-n">1</span><span id="t-dt-1">Abra <strong>Configurações → Geral → Rede → Status da Rede → Configurações IP</strong> (o nome varia pouco entre marcas).</span></li>
+        <li><span class="ds-n">2</span><span id="t-dt-2">Mude <strong>Configuração DNS</strong> de <em>Obter automaticamente</em> para <strong>Digitar manualmente</strong>.</span></li>
         <li><span class="ds-n">3</span><span id="t-dt-3">Digite <span class="code dyn-ip">192.168.1.53</span> e confirme em <strong>OK / Salvar</strong>.</span></li>
       </ol>
-      <div class="dns-tip" id="t-dt-tip"><strong>Dica:</strong> na aba <em>Privacidade &amp; Listas</em> do painel do Cerca Viva, vocÃª tambÃ©m pode ligar o filtro <strong>Smart TVs (LG / Roku / Samsung)</strong> para bloquear anÃºncios da tela inicial da TV!</div>
+      <div class="dns-tip" id="t-dt-tip"><strong>Dica:</strong> na aba <em>Privacidade &amp; Listas</em> do painel do Cerca Viva, você também pode ligar o filtro <strong>Smart TVs (LG / Roku / Samsung)</strong> para bloquear anúncios da tela inicial da TV!</div>
     </div>
 
     <div class="test-strip">
@@ -780,20 +780,20 @@ footer{text-align:center;color:var(--muted);font-size:13px;margin-top:40px;paddi
 
   <!-- COLLAPSIBLE TROUBLESHOOTING -->
   <details class="acc" id="faq-acc">
-    <summary id="t-faq-sum">SoluÃ§Ã£o de problemas (BOOT / RST, cabo USB e reset de fÃ¡brica)</summary>
+    <summary id="t-faq-sum">Solução de problemas (BOOT / RST, cabo USB e reset de fábrica)</summary>
     <div class="acc-body">
       <div class="faq-list">
         <div class="faq-item">
-          <strong id="t-q1">A porta nÃ£o aparece ou falha na hora de conectar (Modo BOOT/RST)</strong>
-          <p id="t-a1">1) Use um cabo USB de dados (cabos sÃ³ de carga nÃ£o transferem dados). 2) Feche o Arduino IDE ou qualquer Monitor Serial aberto. 3) Se ainda falhar ao conectar, segure o botÃ£o <strong>BOOT</strong>, dÃª um toque rÃ¡pido em <strong>RST</strong>, solte <strong>RST</strong> e depois solte <strong>BOOT</strong> â€” e clique em Instalar novamente.</p>
+          <strong id="t-q1">A porta não aparece ou falha na hora de conectar (Modo BOOT/RST)</strong>
+          <p id="t-a1">1) Use um cabo USB de dados (cabos só de carga não transferem dados). 2) Feche o Arduino IDE ou qualquer Monitor Serial aberto. 3) Se ainda falhar ao conectar, segure o botão <strong>BOOT</strong>, dê um toque rápido em <strong>RST</strong>, solte <strong>RST</strong> e depois solte <strong>BOOT</strong> — e clique em Instalar novamente.</p>
         </div>
         <div class="faq-item">
-          <strong id="t-q2">NÃ£o consigo abrir http://192.168.4.1 pelo celular</strong>
+          <strong id="t-q2">Não consigo abrir http://192.168.4.1 pelo celular</strong>
           <p id="t-a2">Desative o 4G/5G temporariamente enquanto estiver no Wi-Fi <span class="code">Cerca Viva-Setup</span> e confira se digitou <span class="code">http://</span> (sem "s") antes de <span class="code">192.168.4.1</span>.</p>
         </div>
         <div class="faq-item">
           <strong id="t-q3">Esqueci a senha, errei o IP fixo ou troquei de roteador (Reset)</strong>
-          <p id="t-a3">Com o ESP32 ligado na energia, segure o botÃ£o fÃ­sico <strong>BOOT</strong> por <strong>5 segundos</strong> atÃ© o LED piscar rÃ¡pido. Ele apaga tudo e volta limpo para o Wi-Fi <span class="code">Cerca Viva-Setup</span>.</p>
+          <p id="t-a3">Com o ESP32 ligado na energia, segure o botão físico <strong>BOOT</strong> por <strong>5 segundos</strong> até o LED piscar rápido. Ele apaga tudo e volta limpo para o Wi-Fi <span class="code">Cerca Viva-Setup</span>.</p>
         </div>
       </div>
     </div>
@@ -801,15 +801,15 @@ footer{text-align:center;color:var(--muted);font-size:13px;margin-top:40px;paddi
 
   <!-- COLLAPSIBLE FEATURES & SPECS -->
   <details class="acc">
-    <summary id="t-feat-sum">O que vem no Cerca Viva &amp; detalhes tÃ©cnicos</summary>
+    <summary id="t-feat-sum">O que vem no Cerca Viva &amp; detalhes técnicos</summary>
     <div class="acc-body">
       <div class="feat-grid">
-        <div class="feat-card"><h4 id="t-f1-t">Motor de Hash 64-bit</h4><p id="t-f1-d">Converte listas oficiais do AdGuard Home e GitHub em hashes de 8 bytes com Bloom Filter de 16 KB na RAM â€” bloqueio instantÃ¢neo com atualizaÃ§Ã£o incremental em segundo plano.</p></div>
-        <div class="feat-card"><h4 id="t-f2-t">DNS Privado (DoH)</h4><p id="t-f2-d">Consultas criptografadas via HTTPS (AdGuard DNS / Quad9 ou servidor personalizado) protegendo a privacidade da rede domÃ©stica.</p></div>
-        <div class="feat-card"><h4 id="t-f3-t">Controle Parental</h4><p id="t-f3-d">YouTube Modo Restrito (Estrito/Moderado), SafeSearch forÃ§ado, HorÃ¡rio de Dormir, categorias (Adulto, Apostas, Namoro) e bloqueio de 20 Apps/Jogos em 1 clique.</p></div>
+        <div class="feat-card"><h4 id="t-f1-t">Motor de Hash 64-bit</h4><p id="t-f1-d">Converte listas oficiais do AdGuard Home e GitHub em hashes de 8 bytes com Bloom Filter de 16 KB na RAM — bloqueio instantâneo com atualização incremental em segundo plano.</p></div>
+        <div class="feat-card"><h4 id="t-f2-t">DNS Privado (DoH)</h4><p id="t-f2-d">Consultas criptografadas via HTTPS (AdGuard DNS / Quad9 ou servidor personalizado) protegendo a privacidade da rede doméstica.</p></div>
+        <div class="feat-card"><h4 id="t-f3-t">Controle Parental</h4><p id="t-f3-d">YouTube Modo Restrito (Estrito/Moderado), SafeSearch forçado, Horário de Dormir, categorias (Adulto, Apostas, Namoro) e bloqueio de 20 Apps/Jogos em 1 clique.</p></div>
         <div class="feat-card"><h4 id="t-f4-t">Rastreamento Nativo</h4><p id="t-f4-d">Bloqueia telemetria embutida em Xiaomi, Samsung, Apple, Windows e Smart TVs usando listas oficiais HaGeZi.</p></div>
-        <div class="feat-card"><h4 id="t-f5-t">Nomes dos Aparelhos</h4><p id="t-f5-d">Descobre automaticamente os nomes dos celulares, PCs e TVs da casa na rede local, com Ã­cones e painel de estatÃ­sticas.</p></div>
-        <div class="feat-card"><h4 id="t-f6-t">Feito para rodar 24/7</h4><p id="t-f6-d">Cache rÃ¡pido na RAM (32 entradas LRU), watchdog de hardware de 30s, reconexÃ£o automÃ¡tica e seguranÃ§a anti-vizinhos no Wi-Fi.</p></div>
+        <div class="feat-card"><h4 id="t-f5-t">Nomes dos Aparelhos</h4><p id="t-f5-d">Descobre automaticamente os nomes dos celulares, PCs e TVs da casa na rede local, com ícones e painel de estatísticas.</p></div>
+        <div class="feat-card"><h4 id="t-f6-t">Feito para rodar 24/7</h4><p id="t-f6-d">Cache rápido na RAM (32 entradas LRU), watchdog de hardware de 30s, reconexão automática e segurança anti-vizinhos no Wi-Fi.</p></div>
       </div>
     </div>
   </details>
@@ -825,11 +825,11 @@ let curState = 'wait';
 
 const STATES = {
   pt: {
-    wait:   { cls:'st-wait',   step:1, badge:'Aguardando conexÃ£o:',          desc:'Plugue um cabo USB de dados no computador e clique em Instalar no ESP32.' },
+    wait:   { cls:'st-wait',   step:1, badge:'Aguardando conexão:',          desc:'Plugue um cabo USB de dados no computador e clique em Instalar no ESP32.' },
     detect: { cls:'st-detect', step:2, badge:'Placa detectada:',             desc:'Escolha a porta USB da placa (USB JTAG/serial, CP210x ou CH340) na janela e clique em Conectar.' },
     flash:  { cls:'st-flash',  step:3, badge:'Gravando firmware...',         desc:'Mantenha o cabo firme e aguarde ~15 segundos sem fechar esta aba.' },
-    done:   { cls:'st-done',   step:4, badge:'InstalaÃ§Ã£o concluÃ­da:',        desc:'Conecte seu celular no Wi-Fi "Cerca Viva-Setup", abra http://192.168.4.1 e ative o IP Fixo.' },
-    err:    { cls:'st-err',    step:2, badge:'NÃ£o foi possÃ­vel abrir a porta:', desc:'Feche Arduino IDE / Monitor Serial, troque para outro cabo USB de dados e confira o Gerenciador de Dispositivos.' }
+    done:   { cls:'st-done',   step:4, badge:'Instalação concluída:',        desc:'Conecte seu celular no Wi-Fi "Cerca Viva-Setup", abra http://192.168.4.1 e ative o IP Fixo.' },
+    err:    { cls:'st-err',    step:2, badge:'Não foi possível abrir a porta:', desc:'Feche Arduino IDE / Monitor Serial, troque para outro cabo USB de dados e confira o Gerenciador de Dispositivos.' }
   },
   en: {
     wait:   { cls:'st-wait',   step:1, badge:'Waiting for connection:',      desc:'Plug a USB data cable into your computer and click Install on ESP32.' },
@@ -843,7 +843,7 @@ const STATES = {
 const I18N = {
   pt: {
     't-gh-btn':'Ver no GitHub',
-    't-hero-title':'Bloqueie anÃºncios na rede toda com um ESP32',
+    't-hero-title':'Bloqueie anúncios na rede toda com um ESP32',
     't-hero-sub':'Grave em qualquer placa ESP32 com Wi-Fi (4 MB+ Flash) direto pelo Chrome ou Edge em 15 segundos. Depois, configure o Wi-Fi pelo celular e deixe rodando na porta USB do roteador.',
     't-f1-step':'Conecte a placa','t-f1-next':'Cabo USB de dados',
     't-f2-step':'Selecione a porta','t-f2-next':'USB / CP210x / CH340',
@@ -855,82 +855,82 @@ const I18N = {
     't-help-link':'Ajuda com a porta serial',
     't-st-err-link':'Deu erro na porta?',
     't-prev-title':'Painel embarcado direto no ESP32',
-    't-prev-sub':'Interface web leve rodando na prÃ³pria placa para acompanhar bloqueios, dispositivos da rede e controle parental em modo claro ou escuro.',
+    't-prev-sub':'Interface web leve rodando na própria placa para acompanhar bloqueios, dispositivos da rede e controle parental em modo claro ou escuro.',
     't-prev-badge':'DoH ativo',
-    't-prev-h':'ProteÃ§Ã£o ativa na rede local',
-    't-prev-s':'14.280 anÃºncios e rastreadores bloqueados em 9 dispositivos',
-    't-pk1':'Consultas DNS','t-pk2':'Bloqueados','t-pk3':'LatÃªncia mÃ©dia','t-pk4':'DomÃ­nios em hash',
-    't-prev-chart':'Consultas nas Ãºltimas 24h','t-leg-ok':'Permitidas','t-leg-blk':'Bloqueadas',
-    't-mob-t':'VocÃª estÃ¡ no celular (ideal para o Passo 4)',
-    't-mob-d':'A gravaÃ§Ã£o na placa (Passos 1 a 3) precisa ser feita no Chrome ou Edge em um computador com cabo USB. Depois de gravar, volte aqui no celular para configurar o Wi-Fi.',
-    't-mob-copy':'Copiar link para abrir no PC','t-mob-go':'JÃ¡ gravei: ir para o Passo 4',
-    't-notall-t':'PÃ¡gina precisa estar em HTTPS',
+    't-prev-h':'Proteção ativa na rede local',
+    't-prev-s':'14.280 anúncios e rastreadores bloqueados em 9 dispositivos',
+    't-pk1':'Consultas DNS','t-pk2':'Bloqueados','t-pk3':'Latência média','t-pk4':'Domínios em hash',
+    't-prev-chart':'Consultas nas últimas 24h','t-leg-ok':'Permitidas','t-leg-blk':'Bloqueadas',
+    't-mob-t':'Você está no celular (ideal para o Passo 4)',
+    't-mob-d':'A gravação na placa (Passos 1 a 3) precisa ser feita no Chrome ou Edge em um computador com cabo USB. Depois de gravar, volte aqui no celular para configurar o Wi-Fi.',
+    't-mob-copy':'Copiar link para abrir no PC','t-mob-go':'Já gravei: ir para o Passo 4',
+    't-notall-t':'Página precisa estar em HTTPS',
     't-notall':'Abra este instalador pelo link seguro HTTPS (GitHub Pages) para liberar a porta USB do navegador.',
-    't-comp-title':'Placas compatÃ­veis',
-    't-comp-sub':'Funciona em qualquer placa da famÃ­lia ESP32 com Wi-Fi e pelo menos 4 MB de Flash. O instalador detecta o chip conectado e envia o binÃ¡rio certo.',
-    't-leg-1':'Porta Micro-USB: energia e gravaÃ§Ã£o','t-leg-2':'Antena Wi-Fi 2.4 GHz integrada','t-leg-3':'BotÃ£o BOOT / GPIO 0','t-leg-4':'BotÃ£o EN / RST: reiniciar placa','t-leg-5':'MÃ³dulo ESP32-WROOM','t-leg-6':'Regulador de tensÃ£o','t-leg-7':'LED de status GPIO 2',
-    't-flash-chk-t':'Requisitos mÃ­nimos de hardware',
-    't-flash-chk-d':'Qualquer placa da famÃ­lia <strong>ESP32 com Wi-Fi e 4 MB ou mais de Flash</strong> (4 MB, 8 MB ou 16 MB). NÃ£o compatÃ­vel com ESP8266, ESP32-H2 (sem Wi-Fi) ou mÃ³dulos de 2 MB. O diagrama acima mostra uma ESP32 DevKitC v4 como referÃªncia.',
+    't-comp-title':'Placas compatíveis',
+    't-comp-sub':'Funciona em qualquer placa da família ESP32 com Wi-Fi e pelo menos 4 MB de Flash. O instalador detecta o chip conectado e envia o binário certo.',
+    't-leg-1':'Porta Micro-USB: energia e gravação','t-leg-2':'Antena Wi-Fi 2.4 GHz integrada','t-leg-3':'Botão BOOT / GPIO 0','t-leg-4':'Botão EN / RST: reiniciar placa','t-leg-5':'Módulo ESP32-WROOM','t-leg-6':'Regulador de tensão','t-leg-7':'LED de status GPIO 2',
+    't-flash-chk-t':'Requisitos mínimos de hardware',
+    't-flash-chk-d':'Qualquer placa da família <strong>ESP32 com Wi-Fi e 4 MB ou mais de Flash</strong> (4 MB, 8 MB ou 16 MB). Não compatível com ESP8266, ESP32-H2 (sem Wi-Fi) ou módulos de 2 MB. O diagrama acima mostra uma ESP32 DevKitC v4 como referência.',
     't-port-acc-sum':'Como identificar a porta certa no Windows (e o que fazer se der erro)',
-    't-port-g1':'Quando clicar em instalar, o navegador pode listar portas Bluetooth ou de sistema. Escolha a porta da sua placa, geralmente <span class="code">USB JTAG/serial debug unit</span> (ESP32-S3/C6) ou <span class="code">CP210x / CH340</span> (ESP32 DevKit padrÃ£o), e clique em <strong>Conectar</strong>.',
-    't-port-g2':'<strong>Na dÃºvida:</strong> desconecte o cabo, clique em Instalar para ver as portas existentes, feche, plugue o cabo de novo e escolha a <strong>porta nova que apareceu</strong>.',
-    't-port-g3':'<strong>Gerenciador de Dispositivos:</strong> aperte Windows + X â†’ <em>Gerenciador de Dispositivos</em> â†’ abra <strong>Portas (COM e LPT)</strong> e confira se aparece <em>USB JTAG/serial</em>, <em>CP210x</em> ou <em>CH340</em>.',
-    't-port-g4':'<strong>Se nÃ£o abrir a porta:</strong> feche Arduino IDE ou Monitor Serial, troque para outro cabo USB de dados (cabos sÃ³ de carga nÃ£o funcionam) ou teste outra porta USB.',
+    't-port-g1':'Quando clicar em instalar, o navegador pode listar portas Bluetooth ou de sistema. Escolha a porta da sua placa, geralmente <span class="code">USB JTAG/serial debug unit</span> (ESP32-S3/C6) ou <span class="code">CP210x / CH340</span> (ESP32 DevKit padrão), e clique em <strong>Conectar</strong>.',
+    't-port-g2':'<strong>Na dúvida:</strong> desconecte o cabo, clique em Instalar para ver as portas existentes, feche, plugue o cabo de novo e escolha a <strong>porta nova que apareceu</strong>.',
+    't-port-g3':'<strong>Gerenciador de Dispositivos:</strong> aperte Windows + X → <em>Gerenciador de Dispositivos</em> → abra <strong>Portas (COM e LPT)</strong> e confira se aparece <em>USB JTAG/serial</em>, <em>CP210x</em> ou <em>CH340</em>.',
+    't-port-g4':'<strong>Se não abrir a porta:</strong> feche Arduino IDE ou Monitor Serial, troque para outro cabo USB de dados (cabos só de carga não funcionam) ou teste outra porta USB.',
     't-step4-title':'Passo 4: Configure o Wi-Fi pelo celular',
-    't-step4-sub':'Terminou de gravar no computador? Agora vocÃª jÃ¡ pode ligar o ESP32 em um carregador USB comum ou na porta USB do roteador e concluir tudo pelo celular.',
+    't-step4-sub':'Terminou de gravar no computador? Agora você já pode ligar o ESP32 em um carregador USB comum ou na porta USB do roteador e concluir tudo pelo celular.',
     't-m1-t':'4.1 Conecte no Wi-Fi da placa',
-    't-m1-d':'Abra o Wi-Fi do celular e entre na rede <span class="copy-wrap"><span class="code">Cerca Viva-Setup</span><button type="button" class="copy-btn" onclick="copyText(\'Cerca Viva-Setup\')" data-copy-lbl>Copiar</button></span>. Ela nÃ£o pede senha inicial.',
-    't-m2-t':'4.2 Abra o endereÃ§o no navegador',
-    't-m2-d':'No Chrome ou Safari, abra <span class="copy-wrap"><span class="code">http://192.168.4.1</span><button type="button" class="copy-btn" onclick="copyText(\'http://192.168.4.1\')" data-copy-lbl>Copiar</button></span> (porta HTTP padrÃ£o <strong>80</strong>) e crie seu usuÃ¡rio e senha.',
+    't-m1-d':'Abra o Wi-Fi do celular e entre na rede <span class="copy-wrap"><span class="code">Cerca Viva-Setup</span><button type="button" class="copy-btn" onclick="copyText(\'Cerca Viva-Setup\')" data-copy-lbl>Copiar</button></span>. Ela não pede senha inicial.',
+    't-m2-t':'4.2 Abra o endereço no navegador',
+    't-m2-d':'No Chrome ou Safari, abra <span class="copy-wrap"><span class="code">http://192.168.4.1</span><button type="button" class="copy-btn" onclick="copyText(\'http://192.168.4.1\')" data-copy-lbl>Copiar</button></span> (porta HTTP padrão <strong>80</strong>) e crie seu usuário e senha.',
     't-m3-t':'4.3 Escolha o Wi-Fi da casa + IP Fixo',
-    't-m3-d':'Escolha seu Wi-Fi <strong>2.4 GHz</strong> (ESP32 nÃ£o enxerga 5 GHz), digite a senha e ative <strong>Usar IP Fixo (EstÃ¡tico)</strong>, por exemplo <span class="copy-wrap"><span class="code">192.168.1.53</span><button type="button" class="copy-btn" onclick="copyText(\'192.168.1.53\')" data-copy-lbl>Copiar</button></span>.',
+    't-m3-d':'Escolha seu Wi-Fi <strong>2.4 GHz</strong> (ESP32 não enxerga 5 GHz), digite a senha e ative <strong>Usar IP Fixo (Estático)</strong>, por exemplo <span class="copy-wrap"><span class="code">192.168.1.53</span><button type="button" class="copy-btn" onclick="copyText(\'192.168.1.53\')" data-copy-lbl>Copiar</button></span>.',
     't-m4-t':'4.4 Ative na casa inteira (DNS Porta 53)',
-    't-m4-d':'Anote o IP final do Cerca Viva e coloque esse nÃºmero como <strong>DNS PrimÃ¡rio (Porta 53)</strong> no seu roteador (ou direto no Wi-Fi do celular/PC/TV).',
-    't-ipf-t':'Por que ativar o IP Fixo (EstÃ¡tico)?',
-    't-ipf-d':'No modo automÃ¡tico (DHCP), se faltar luz ou o roteador reiniciar ele pode entregar outro IP para o ESP32 e os aparelhos perdem o DNS atÃ© vocÃª reconfigurar tudo. Com o <strong>IP Fixo ativado</strong>, o Cerca Viva mantÃ©m sempre o mesmo endereÃ§o (como <span class="code">192.168.1.53</span>) rodando 24/7.',
+    't-m4-d':'Anote o IP final do Cerca Viva e coloque esse número como <strong>DNS Primário (Porta 53)</strong> no seu roteador (ou direto no Wi-Fi do celular/PC/TV).',
+    't-ipf-t':'Por que ativar o IP Fixo (Estático)?',
+    't-ipf-d':'No modo automático (DHCP), se faltar luz ou o roteador reiniciar ele pode entregar outro IP para o ESP32 e os aparelhos perdem o DNS até você reconfigurar tudo. Com o <strong>IP Fixo ativado</strong>, o Cerca Viva mantém sempre o mesmo endereço (como <span class="code">192.168.1.53</span>) rodando 24/7.',
     't-dg-title':'Passo 5: Ative o bloqueio nos aparelhos (Guia Interativo)',
-    't-dg-sub':'Digite o IP que apareceu no painel do Cerca Viva e escolha onde vocÃª quer configurar. Configurar no roteador protege a casa inteira de uma vez.',
+    't-dg-sub':'Digite o IP que apareceu no painel do Cerca Viva e escolha onde você quer configurar. Configurar no roteador protege a casa inteira de uma vez.',
     't-dg-iplbl':'Seu IP do Cerca Viva (Porta 53):',
     't-dg-copy':'Copiar IP',
     'dt-router':'Roteador (Casa Toda)','dt-windows':'Windows 10 / 11','dt-android':'Android','dt-ios':'iPhone / iPad','dt-tv':'Smart TV',
     't-dr-h':'Configurar no Roteador (protege celulares, PCs e TVs automaticamente)',
-    't-dr-1':'Abra o painel do seu roteador no navegador, geralmente <span class="code">http://192.168.1.1</span> ou <span class="code">http://192.168.0.1</span> (o endereÃ§o e a senha ficam na etiqueta embaixo do roteador).',
-    't-dr-2':'Entre em <strong>Rede / LAN â†’ Servidor DHCP</strong> (em alguns roteadores aparece como <em>ConfiguraÃ§Ãµes de LAN</em> ou <em>DHCP</em>).',
-    't-dr-3':'No campo <strong>DNS PrimÃ¡rio</strong>, coloque <span class="code dyn-ip">192.168.1.53</span> (Porta 53). Deixe o <strong>DNS SecundÃ¡rio em branco</strong> (ou repita <span class="code dyn-ip">192.168.1.53</span>) para nenhum anÃºncio vazar.',
+    't-dr-1':'Abra o painel do seu roteador no navegador, geralmente <span class="code">http://192.168.1.1</span> ou <span class="code">http://192.168.0.1</span> (o endereço e a senha ficam na etiqueta embaixo do roteador).',
+    't-dr-2':'Entre em <strong>Rede / LAN → Servidor DHCP</strong> (em alguns roteadores aparece como <em>Configurações de LAN</em> ou <em>DHCP</em>).',
+    't-dr-3':'No campo <strong>DNS Primário</strong>, coloque <span class="code dyn-ip">192.168.1.53</span> (Porta 53). Deixe o <strong>DNS Secundário em branco</strong> (ou repita <span class="code dyn-ip">192.168.1.53</span>) para nenhum anúncio vazar.',
     't-dr-4':'Clique em <strong>Salvar</strong> e desconecte/reconecte o Wi-Fi dos aparelhos (ou reinicie o roteador).',
-    't-dr-tip':'<strong>Nota:</strong> alguns roteadores de operadora bloqueiam a troca do DNS. Se o seu nÃ£o deixar alterar, use as abas acima para configurar direto no Windows, Android, iPhone ou Smart TV.',
+    't-dr-tip':'<strong>Nota:</strong> alguns roteadores de operadora bloqueiam a troca do DNS. Se o seu não deixar alterar, use as abas acima para configurar direto no Windows, Android, iPhone ou Smart TV.',
     't-dw-h':'Configurar no Windows 10 / 11',
-    't-dw-1':'Aperte a tecla Windows, abra <strong>ConfiguraÃ§Ãµes â†’ Rede e Internet â†’ Wi-Fi</strong> (ou <strong>Ethernet</strong> se usar cabo) e clique em <strong>Propriedades</strong> da sua rede.',
-    't-dw-2':'Em <strong>AtribuiÃ§Ã£o de servidor DNS</strong>, clique em <strong>Editar</strong>, mude de <em>AutomÃ¡tico</em> para <strong>Manual</strong> e ligue a chave <strong>IPv4</strong>.',
+    't-dw-1':'Aperte a tecla Windows, abra <strong>Configurações → Rede e Internet → Wi-Fi</strong> (ou <strong>Ethernet</strong> se usar cabo) e clique em <strong>Propriedades</strong> da sua rede.',
+    't-dw-2':'Em <strong>Atribuição de servidor DNS</strong>, clique em <strong>Editar</strong>, mude de <em>Automático</em> para <strong>Manual</strong> e ligue a chave <strong>IPv4</strong>.',
     't-dw-3':'Em <strong>DNS preferencial</strong>, digite <span class="code dyn-ip">192.168.1.53</span>, deixe o DNS alternativo vazio e clique em <strong>Salvar</strong>.',
-    't-dw-tip':'<strong>Dica do navegador:</strong> no Chrome/Edge, abra <em>ConfiguraÃ§Ãµes â†’ Privacidade e seguranÃ§a â†’ SeguranÃ§a</em> e confira se "Usar DNS seguro" estÃ¡ usando o provedor do sistema (ou desligado), senÃ£o o navegador pula o bloqueador.',
+    't-dw-tip':'<strong>Dica do navegador:</strong> no Chrome/Edge, abra <em>Configurações → Privacidade e segurança → Segurança</em> e confira se "Usar DNS seguro" está usando o provedor do sistema (ou desligado), senão o navegador pula o bloqueador.',
     't-da-h':'Configurar no Celular Android',
-    't-da-1':'Abra <strong>ConfiguraÃ§Ãµes â†’ Wi-Fi</strong>, toque na engrenagem ao lado da sua rede Wi-Fi e depois no Ã­cone de <strong>lÃ¡pis (Editar)</strong>.',
-    't-da-2':'Toque em <strong>OpÃ§Ãµes avanÃ§adas</strong> e mude <strong>ConfiguraÃ§Ãµes de IP</strong> de <em>DHCP</em> para <strong>EstÃ¡tico</strong>.',
-    't-da-3':'Role atÃ© <strong>DNS 1</strong>, apague o nÃºmero antigo e digite <span class="code dyn-ip">192.168.1.53</span>. Apague o <strong>DNS 2</strong> (ou repita <span class="code dyn-ip">192.168.1.53</span>) e toque em <strong>Salvar</strong>.',
-    't-da-tip':'<strong>Importante no Android:</strong> vÃ¡ em <em>ConfiguraÃ§Ãµes â†’ Rede e Internet â†’ DNS Privado</em> e deixe em <strong>Desativado</strong> (ou AutomÃ¡tico). Se estiver configurado para outro provedor (ex.: dns.google), o celular ignora o Cerca Viva.',
+    't-da-1':'Abra <strong>Configurações → Wi-Fi</strong>, toque na engrenagem ao lado da sua rede Wi-Fi e depois no ícone de <strong>lápis (Editar)</strong>.',
+    't-da-2':'Toque em <strong>Opções avançadas</strong> e mude <strong>Configurações de IP</strong> de <em>DHCP</em> para <strong>Estático</strong>.',
+    't-da-3':'Role até <strong>DNS 1</strong>, apague o número antigo e digite <span class="code dyn-ip">192.168.1.53</span>. Apague o <strong>DNS 2</strong> (ou repita <span class="code dyn-ip">192.168.1.53</span>) e toque em <strong>Salvar</strong>.',
+    't-da-tip':'<strong>Importante no Android:</strong> vá em <em>Configurações → Rede e Internet → DNS Privado</em> e deixe em <strong>Desativado</strong> (ou Automático). Se estiver configurado para outro provedor (ex.: dns.google), o celular ignora o Cerca Viva.',
     't-di-h':'Configurar no iPhone / iPad (iOS)',
-    't-di-1':'Abra <strong>Ajustes â†’ Wi-Fi</strong> e toque no Ã­cone azul <strong>(i)</strong> ao lado da rede da sua casa.',
-    't-di-2':'Role atÃ© <strong>Configurar DNS</strong> e mude de <em>AutomÃ¡tico</em> para <strong>Manual</strong>.',
-    't-di-3':'Toque no botÃ£o vermelho <strong>âˆ’</strong> para apagar os IPs antigos, toque em <strong>Adicionar Servidor</strong>, digite <span class="code dyn-ip">192.168.1.53</span> e toque em <strong>Salvar</strong>.',
-    't-di-tip':'<strong>Nota para iOS:</strong> se o iCloud Private Relay estiver ativo no Safari, alguns anÃºncios dentro do Safari podem passar por ele; nos apps e demais navegadores o bloqueio jÃ¡ funciona normalmente.',
+    't-di-1':'Abra <strong>Ajustes → Wi-Fi</strong> e toque no ícone azul <strong>(i)</strong> ao lado da rede da sua casa.',
+    't-di-2':'Role até <strong>Configurar DNS</strong> e mude de <em>Automático</em> para <strong>Manual</strong>.',
+    't-di-3':'Toque no botão vermelho <strong>×</strong> para apagar os IPs antigos, toque em <strong>Adicionar Servidor</strong>, digite <span class="code dyn-ip">192.168.1.53</span> e toque em <strong>Salvar</strong>.',
+    't-di-tip':'<strong>Nota para iOS:</strong> se o iCloud Private Relay estiver ativo no Safari, alguns anúncios dentro do Safari podem passar por ele; nos apps e demais navegadores o bloqueio já funciona normalmente.',
     't-dt-h':'Configurar na Smart TV (Samsung / LG / Android TV)',
-    't-dt-1':'Abra <strong>ConfiguraÃ§Ãµes â†’ Geral â†’ Rede â†’ Status da Rede â†’ ConfiguraÃ§Ãµes IP</strong> (o nome varia pouco entre marcas).',
-    't-dt-2':'Mude <strong>ConfiguraÃ§Ã£o DNS</strong> de <em>Obter automaticamente</em> para <strong>Digitar manualmente</strong>.',
+    't-dt-1':'Abra <strong>Configurações → Geral → Rede → Status da Rede → Configurações IP</strong> (o nome varia pouco entre marcas).',
+    't-dt-2':'Mude <strong>Configuração DNS</strong> de <em>Obter automaticamente</em> para <strong>Digitar manualmente</strong>.',
     't-dt-3':'Digite <span class="code dyn-ip">192.168.1.53</span> e confirme em <strong>OK / Salvar</strong>.',
-    't-dt-tip':'<strong>Dica:</strong> na aba <em>Privacidade &amp; Listas</em> do painel do Cerca Viva, vocÃª tambÃ©m pode ligar o filtro <strong>Smart TVs (LG / Roku / Samsung)</strong> para bloquear anÃºncios da tela inicial da TV.',
+    't-dt-tip':'<strong>Dica:</strong> na aba <em>Privacidade &amp; Listas</em> do painel do Cerca Viva, você também pode ligar o filtro <strong>Smart TVs (LG / Roku / Samsung)</strong> para bloquear anúncios da tela inicial da TV.',
     't-dg-test':'Acesse o painel de controle do Cerca Viva pelo navegador para acompanhar os bloqueios:',
-    't-faq-sum':'SoluÃ§Ã£o de problemas (BOOT / RST, cabo USB e reset de fÃ¡brica)',
-    't-q1':'A porta nÃ£o aparece ou falha na hora de conectar (Modo BOOT/RST)','t-a1':'1) Use um cabo USB de dados (cabos sÃ³ de carga nÃ£o transferem dados). 2) Feche o Arduino IDE ou qualquer Monitor Serial aberto. 3) Se ainda falhar ao conectar, segure o botÃ£o <strong>BOOT</strong>, dÃª um toque rÃ¡pido em <strong>RST</strong>, solte <strong>RST</strong>, depois solte <strong>BOOT</strong> e clique em Instalar novamente.',
-    't-q2':'NÃ£o consigo abrir http://192.168.4.1 pelo celular','t-a2':'Desative o 4G/5G temporariamente enquanto estiver no Wi-Fi <span class="code">Cerca Viva-Setup</span> e confira se digitou <span class="code">http://</span> (sem "s") antes de <span class="code">192.168.4.1</span>.',
-    't-q3':'Esqueci a senha, errei o IP fixo ou troquei de roteador (Reset)','t-a3':'Com o ESP32 ligado na energia, segure o botÃ£o fÃ­sico <strong>BOOT</strong> por <strong>5 segundos</strong> atÃ© o LED piscar rÃ¡pido. Ele apaga tudo e volta limpo para o Wi-Fi <span class="code">Cerca Viva-Setup</span>.',
-    't-feat-sum':'O que vem no Cerca Viva e detalhes tÃ©cnicos',
-    't-f1-t':'Motor de Hash 64-bit','t-f1-d':'Converte listas oficiais do AdGuard Home e GitHub em hashes de 8 bytes com Bloom Filter de 16 KB na RAM, com atualizaÃ§Ã£o incremental em segundo plano.',
-    't-f2-t':'DNS Privado (DoH)','t-f2-d':'Consultas criptografadas via HTTPS (AdGuard DNS / Quad9 ou servidor personalizado) protegendo a privacidade da rede domÃ©stica.',
-    't-f3-t':'Controle Parental','t-f3-d':'YouTube Modo Restrito (Estrito/Moderado), SafeSearch forÃ§ado, HorÃ¡rio de Dormir, categorias (Adulto, Apostas, Namoro) e bloqueio de 20 Apps/Jogos em 1 clique.',
+    't-faq-sum':'Solução de problemas (BOOT / RST, cabo USB e reset de fábrica)',
+    't-q1':'A porta não aparece ou falha na hora de conectar (Modo BOOT/RST)','t-a1':'1) Use um cabo USB de dados (cabos só de carga não transferem dados). 2) Feche o Arduino IDE ou qualquer Monitor Serial aberto. 3) Se ainda falhar ao conectar, segure o botão <strong>BOOT</strong>, dê um toque rápido em <strong>RST</strong>, solte <strong>RST</strong>, depois solte <strong>BOOT</strong> e clique em Instalar novamente.',
+    't-q2':'Não consigo abrir http://192.168.4.1 pelo celular','t-a2':'Desative o 4G/5G temporariamente enquanto estiver no Wi-Fi <span class="code">Cerca Viva-Setup</span> e confira se digitou <span class="code">http://</span> (sem "s") antes de <span class="code">192.168.4.1</span>.',
+    't-q3':'Esqueci a senha, errei o IP fixo ou troquei de roteador (Reset)','t-a3':'Com o ESP32 ligado na energia, segure o botão físico <strong>BOOT</strong> por <strong>5 segundos</strong> até o LED piscar rápido. Ele apaga tudo e volta limpo para o Wi-Fi <span class="code">Cerca Viva-Setup</span>.',
+    't-feat-sum':'O que vem no Cerca Viva e detalhes técnicos',
+    't-f1-t':'Motor de Hash 64-bit','t-f1-d':'Converte listas oficiais do AdGuard Home e GitHub em hashes de 8 bytes com Bloom Filter de 16 KB na RAM, com atualização incremental em segundo plano.',
+    't-f2-t':'DNS Privado (DoH)','t-f2-d':'Consultas criptografadas via HTTPS (AdGuard DNS / Quad9 ou servidor personalizado) protegendo a privacidade da rede doméstica.',
+    't-f3-t':'Controle Parental','t-f3-d':'YouTube Modo Restrito (Estrito/Moderado), SafeSearch forçado, Horário de Dormir, categorias (Adulto, Apostas, Namoro) e bloqueio de 20 Apps/Jogos em 1 clique.',
     't-f4-t':'Rastreamento Nativo','t-f4-d':'Bloqueia telemetria embutida em Xiaomi, Samsung, Apple, Windows e Smart TVs usando listas oficiais HaGeZi.',
-    't-f5-t':'Nomes dos Aparelhos','t-f5-d':'Descobre automaticamente os nomes dos celulares, PCs e TVs da casa na rede local, com Ã­cones e painel de estatÃ­sticas.',
-    't-f6-t':'Feito para rodar 24/7','t-f6-d':'Cache rÃ¡pido na RAM (32 entradas LRU), watchdog de hardware de 30s, reconexÃ£o automÃ¡tica e seguranÃ§a anti-vizinhos no Wi-Fi.'
+    't-f5-t':'Nomes dos Aparelhos','t-f5-d':'Descobre automaticamente os nomes dos celulares, PCs e TVs da casa na rede local, com ícones e painel de estatísticas.',
+    't-f6-t':'Feito para rodar 24/7','t-f6-d':'Cache rápido na RAM (32 entradas LRU), watchdog de hardware de 30s, reconexão automática e segurança anti-vizinhos no Wi-Fi.'
   },
   en: {
     't-gh-btn':'View on GitHub',
@@ -953,7 +953,7 @@ const I18N = {
     't-pk1':'DNS Queries','t-pk2':'Vivaed','t-pk3':'Avg Latency','t-pk4':'Hashed Domains',
     't-prev-chart':'Queries in the last 24h','t-leg-ok':'Allowed','t-leg-blk':'Vivaed',
     't-mob-t':'You are on a phone (great for Step 4)',
-    't-mob-d':'Flashing the board (Steps 1â€“3) requires Chrome or Edge on a computer with a USB data cable. Once flashed, return here on your phone to finish Wi-Fi setup.',
+    't-mob-d':'Flashing the board (Steps 1—3) requires Chrome or Edge on a computer with a USB data cable. Once flashed, return here on your phone to finish Wi-Fi setup.',
     't-mob-copy':'Copy link to open on PC','t-mob-go':'Already flashed: go to Step 4',
     't-notall-t':'HTTPS is required',
     't-notall':'Open this installer over HTTPS (GitHub Pages) so your browser can access USB serial ports.',
@@ -965,7 +965,7 @@ const I18N = {
     't-port-acc-sum':'How to pick the right port on Windows (and fix errors)',
     't-port-g1':'When you click Install, your browser may list Bluetooth or system ports. Choose your board port, usually <span class="code">USB JTAG/serial debug unit</span> (ESP32-S3/C6) or <span class="code">CP210x / CH340</span> (standard ESP32 DevKit), and click <strong>Connect</strong>.',
     't-port-g2':'<strong>If unsure:</strong> unplug the cable, click Install to see existing ports, close it, plug the cable back in, and pick the <strong>newly added port</strong>.',
-    't-port-g3':'<strong>Device Manager:</strong> press Win + X â†’ <em>Device Manager</em> â†’ expand <strong>Ports (COM &amp; LPT)</strong> and verify <em>USB JTAG/serial</em>, <em>CP210x</em>, or <em>CH340</em>.',
+    't-port-g3':'<strong>Device Manager:</strong> press Win + X → <em>Device Manager</em> → expand <strong>Ports (COM &amp; LPT)</strong> and verify <em>USB JTAG/serial</em>, <em>CP210x</em>, or <em>CH340</em>.',
     't-port-g4':'<strong>If port fails to open:</strong> close Arduino IDE or any Serial Monitor, try a verified USB data cable (charge-only cables do not work), or switch USB ports.',
     't-step4-title':'Step 4: Set up Wi-Fi from your phone',
     't-step4-sub':'Finished flashing on your computer? You can now plug the ESP32 into any USB wall adapter or your router\'s USB port and complete setup from your phone.',
@@ -986,27 +986,27 @@ const I18N = {
     'dt-router':'Router (Whole Home)','dt-windows':'Windows 10 / 11','dt-android':'Android','dt-ios':'iPhone / iPad','dt-tv':'Smart TV',
     't-dr-h':'Router Setup (protects phones, PCs, and TVs automatically)',
     't-dr-1':'Open your router admin page in a browser, usually <span class="code">http://192.168.1.1</span> or <span class="code">http://192.168.0.1</span> (address and password are on the sticker under the router).',
-    't-dr-2':'Go to <strong>Network / LAN â†’ DHCP Server</strong> (sometimes called <em>LAN Settings</em> or <em>DHCP</em>).',
+    't-dr-2':'Go to <strong>Network / LAN → DHCP Server</strong> (sometimes called <em>LAN Settings</em> or <em>DHCP</em>).',
     't-dr-3':'Set <strong>Primary DNS</strong> to <span class="code dyn-ip">192.168.1.53</span> (Port 53). Leave <strong>Secondary DNS blank</strong> (or repeat <span class="code dyn-ip">192.168.1.53</span>) so ads cannot bypass it.',
     't-dr-4':'Click <strong>Save</strong> and reconnect Wi-Fi on your devices (or reboot the router).',
     't-dr-tip':'<strong>Note:</strong> some ISP-locked routers do not let you change DNS. If yours locks DHCP DNS, use the tabs above to set it directly on Windows, Android, iPhone, or Smart TV.',
     't-dw-h':'Windows 10 / 11 Setup',
-    't-dw-1':'Press the Windows key, open <strong>Settings â†’ Network &amp; internet â†’ Wi-Fi</strong> (or <strong>Ethernet</strong>) and click your network <strong>Properties</strong>.',
+    't-dw-1':'Press the Windows key, open <strong>Settings → Network &amp; internet → Wi-Fi</strong> (or <strong>Ethernet</strong>) and click your network <strong>Properties</strong>.',
     't-dw-2':'Next to <strong>DNS server assignment</strong>, click <strong>Edit</strong>, switch from <em>Automatic</em> to <strong>Manual</strong>, and turn on <strong>IPv4</strong>.',
     't-dw-3':'In <strong>Preferred DNS</strong>, enter <span class="code dyn-ip">192.168.1.53</span>, leave Alternate DNS blank, and click <strong>Save</strong>.',
-    't-dw-tip':'<strong>Browser tip:</strong> in Chrome/Edge, check <em>Settings â†’ Privacy and security â†’ Security</em> and ensure "Use secure DNS" uses your OS default (or is off), otherwise the browser bypasses local DNS.',
+    't-dw-tip':'<strong>Browser tip:</strong> in Chrome/Edge, check <em>Settings → Privacy and security → Security</em> and ensure "Use secure DNS" uses your OS default (or is off), otherwise the browser bypasses local DNS.',
     't-da-h':'Android Phone Setup',
-    't-da-1':'Open <strong>Settings â†’ Wi-Fi</strong>, tap the gear icon next to your Wi-Fi, then tap the <strong>pencil (Edit)</strong> icon.',
+    't-da-1':'Open <strong>Settings → Wi-Fi</strong>, tap the gear icon next to your Wi-Fi, then tap the <strong>pencil (Edit)</strong> icon.',
     't-da-2':'Tap <strong>Advanced options</strong> and switch <strong>IP settings</strong> from <em>DHCP</em> to <strong>Static</strong>.',
     't-da-3':'Scroll to <strong>DNS 1</strong>, enter <span class="code dyn-ip">192.168.1.53</span>, clear <strong>DNS 2</strong> (or repeat <span class="code dyn-ip">192.168.1.53</span>), and tap <strong>Save</strong>.',
-    't-da-tip':'<strong>Important on Android:</strong> go to <em>Settings â†’ Network &amp; internet â†’ Private DNS</em> and set it to <strong>Off</strong> (or Automatic). If locked to another DNS provider, Android ignores Cerca Viva.',
+    't-da-tip':'<strong>Important on Android:</strong> go to <em>Settings → Network &amp; internet → Private DNS</em> and set it to <strong>Off</strong> (or Automatic). If locked to another DNS provider, Android ignores Cerca Viva.',
     't-di-h':'iPhone / iPad (iOS) Setup',
-    't-di-1':'Open <strong>Settings â†’ Wi-Fi</strong> and tap the blue <strong>(i)</strong> icon next to your home network.',
+    't-di-1':'Open <strong>Settings → Wi-Fi</strong> and tap the blue <strong>(i)</strong> icon next to your home network.',
     't-di-2':'Scroll down to <strong>Configure DNS</strong> and switch from <em>Automatic</em> to <strong>Manual</strong>.',
-    't-di-3':'Tap the red <strong>âˆ’</strong> button to remove old DNS servers, tap <strong>Add Server</strong>, type <span class="code dyn-ip">192.168.1.53</span>, and tap <strong>Save</strong>.',
+    't-di-3':'Tap the red <strong>×</strong> button to remove old DNS servers, tap <strong>Add Server</strong>, type <span class="code dyn-ip">192.168.1.53</span>, and tap <strong>Save</strong>.',
     't-di-tip':'<strong>Note for iOS:</strong> apps and browsers now filter ads through Cerca Viva automatically.',
     't-dt-h':'Smart TV Setup (Samsung / LG / Android TV)',
-    't-dt-1':'Open <strong>Settings â†’ General â†’ Network â†’ Network Status â†’ IP Settings</strong> (exact wording varies slightly by brand).',
+    't-dt-1':'Open <strong>Settings → General → Network → Network Status → IP Settings</strong> (exact wording varies slightly by brand).',
     't-dt-2':'Switch <strong>DNS Setting</strong> from <em>Get automatically</em> to <strong>Enter manually</strong>.',
     't-dt-3':'Enter <span class="code dyn-ip">192.168.1.53</span> and press <strong>OK / Save</strong>.',
     't-dt-tip':'<strong>Tip:</strong> inside Cerca Viva\'s <em>Privacy &amp; Lists</em> tab, enable the <strong>Smart TVs (LG / Roku / Samsung)</strong> tracker filter to also block TV home-screen ads.',
@@ -1244,6 +1244,3 @@ updateSiteThemeBtn();
 
 
 
-<style>[data-theme="dark"]{--done-bg:rgba(96,165,250,.12);--done-border:rgba(96,165,250,.38)}</style>
-<style>.toast{border-color:rgba(96,165,250,.3)!important}</style>
-</style>
