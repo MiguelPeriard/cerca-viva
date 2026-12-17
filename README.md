@@ -23,7 +23,7 @@
 <br>
 
 <p>
-  <a href="https://cdn.jsdelivr.net/gh/MiguelPeriard/cerca-viva@main/Cerca-Viva/docs/index.html">
+  <a href="https://miguelperiard.github.io/cerca-viva/Cerca-Viva/docs/index.html">
     <img src="Cerca-Viva/docs/assets/cta-installer-pt.svg" alt="Abrir Instalador Web" width="256">
   </a>
 </p>
@@ -80,7 +80,7 @@ Os dispositivos da rede enviam consultas DNS para o ESP32 na porta `53`. Domíni
 
 ## Instalação
 
-Os passos 1 a 3 são feitos no computador usando **Google Chrome** ou **Microsoft Edge** em [miguelperiard.github.io/cerca-viva/Cerca-Viva/docs/](https://cdn.jsdelivr.net/gh/MiguelPeriard/cerca-viva@main/Cerca-Viva/docs/index.html). Os passos 4 e 5 podem ser feitos pelo celular ou PC.
+Os passos 1 a 3 são feitos no computador usando **Google Chrome** ou **Microsoft Edge** em [miguelperiard.github.io/cerca-viva/Cerca-Viva/docs/](https://miguelperiard.github.io/cerca-viva/Cerca-Viva/docs/index.html). Os passos 4 e 5 podem ser feitos pelo celular ou PC.
 
 ### 1. Conecte a placa
 
@@ -88,7 +88,7 @@ Plugue seu ESP32 no computador com um **cabo USB de dados**. Cabos feitos apenas
 
 ### 2. Escolha a porta serial
 
-Abra [https://cdn.jsdelivr.net/gh/MiguelPeriard/cerca-viva@main/Cerca-Viva/docs/index.html](https://cdn.jsdelivr.net/gh/MiguelPeriard/cerca-viva@main/Cerca-Viva/docs/index.html) no Chrome ou Edge, clique em **Instalar Cerca Viva agora** e selecione a porta da placa, geralmente **`USB JTAG/serial debug unit`** (ESP32-S3/S3/C6) ou **`CP210x` / `CH340`** (ESP32 DevKit clássico).
+Abra [https://miguelperiard.github.io/cerca-viva/Cerca-Viva/docs/index.html](https://miguelperiard.github.io/cerca-viva/Cerca-Viva/docs/index.html) no Chrome ou Edge, clique em **Instalar Cerca Viva agora** e selecione a porta da placa, geralmente **`USB JTAG/serial debug unit`** (ESP32-S3/S3/C6) ou **`CP210x` / `CH340`** (ESP32 DevKit clássico).
 
 <p align="center">
   <img src="Cerca-Viva/docs/assets/port-picker-win.svg" alt="Seleção da porta COM do ESP32 no Chrome ou Edge" width="420" />
@@ -118,7 +118,7 @@ Clique em **Connect**, depois em **Install Cerca Viva**, e aguarde cerca de **15
 
 ### 5. Aponte o DNS para o Cerca Viva
 
-Substitua `192.168.1.53` abaixo pelo IP Fixo escolhido (DNS porta `53`). Você também pode usar o gerador interativo de IP na página do [Instalador Web](https://cdn.jsdelivr.net/gh/MiguelPeriard/cerca-viva@main/Cerca-Viva/docs/index.html#dns-guide-section).
+Substitua `192.168.1.53` abaixo pelo IP Fixo escolhido (DNS porta `53`). Você também pode usar o gerador interativo de IP na página do [Instalador Web](https://miguelperiard.github.io/cerca-viva/Cerca-Viva/docs/index.html#dns-guide-section).
 
 #### Roteador (recomendado, cobre toda a casa)
 
@@ -171,7 +171,7 @@ Alguns roteadores de operadora travam o DNS no DHCP. Nesse caso, configure o DNS
 
 ## Placas compatíveis
 
-Qualquer placa da família ESP32 com **Wi-Fi e pelo menos 4 MB de Flash** (4 MB, 8 MB ou 16 MB) é compatível. O [Instalador Web](https://cdn.jsdelivr.net/gh/MiguelPeriard/cerca-viva@main/Cerca-Viva/docs/index.html) detecta o chip automaticamente e grava o binário correto.
+Qualquer placa da família ESP32 com **Wi-Fi e pelo menos 4 MB de Flash** (4 MB, 8 MB ou 16 MB) é compatível. O [Instalador Web](https://miguelperiard.github.io/cerca-viva/Cerca-Viva/docs/index.html) detecta o chip automaticamente e grava o binário correto.
 
 | Família do chip | Exemplos de placas | <kbd>BOOT</kbd> (Reset de fábrica 5s) | LED de status padrão |
 | :--- | :--- | :--- | :--- |
