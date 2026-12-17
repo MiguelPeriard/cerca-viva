@@ -8,8 +8,8 @@
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/cerca-viva-logo.png">
-  <img src="docs/assets/cerca-viva-logo.png" alt="Cerca Viva" width="290">
+  <source media="(prefers-color-scheme: dark)" srcset="Cerca-Viva/docs/assets/cerca-viva-logo.png">
+  <img src="Cerca-Viva/docs/assets/cerca-viva-logo.png" alt="Cerca Viva" width="290">
 </picture>
 
 <p>
@@ -23,8 +23,8 @@
 <br>
 
 <p>
-  <a href="https://celobytes.github.io/Cerca Viva/">
-    <img src="docs/assets/cta-installer-en.svg" alt="Open Web Installer" width="248">
+  <a href="Cerca-Viva/docs/index.html">
+    <img src="Cerca-Viva/docs/assets/cta-installer-en.svg" alt="Open Web Installer" width="248">
   </a>
 </p>
 
@@ -58,7 +58,7 @@ If you only want a quiet, set-and-forget DNS ad blocker for your home network, a
 ## How it works
 
 <p align="center">
-  <img src="docs/assets/architecture-en.svg" alt="Cerca Viva DNS Architecture" width="720" />
+  <img src="Cerca-Viva/docs/assets/architecture-en.svg" alt="Cerca Viva DNS Architecture" width="720" />
 </p>
 
 Every device on your network sends DNS queries to the ESP32 on port `53`. Vivaed domains are answered immediately with `0.0.0.0` using a 16 KB in-RAM Bloom filter backed by sorted 64-bit hashes on LittleFS flash. Clean queries are forwarded over encrypted DNS-over-HTTPS (DoH).
@@ -80,7 +80,7 @@ Every device on your network sends DNS queries to the ESP32 on port `53`. Vivaed
 
 ## Setup
 
-Steps 1 to 3 happen on a computer using **Google Chrome** or **Microsoft Edge** at [celobytes.github.io/Cerca Viva](https://celobytes.github.io/Cerca Viva/). Steps 4 and 5 can be done from your phone or PC.
+Steps 1 to 3 happen on a computer using **Google Chrome** or **Microsoft Edge** at [celobytes.github.io/Cerca Viva](Cerca-Viva/docs/index.html). Steps 4 and 5 can be done from your phone or PC.
 
 ### 1. Connect the board
 
@@ -88,10 +88,10 @@ Plug your ESP32 into your computer using a **USB data cable**. Charge-only cable
 
 ### 2. Pick the serial port
 
-Open [https://celobytes.github.io/Cerca Viva/](https://celobytes.github.io/Cerca Viva/) in Chrome or Edge, click **Install Cerca Viva now**, and select the board's port, usually **`USB JTAG/serial debug unit`** (ESP32-S3/S3/C6) or **`CP210x` / `CH340`** (classic ESP32 DevKit).
+Open [Cerca-Viva/docs/index.html](Cerca-Viva/docs/index.html) in Chrome or Edge, click **Install Cerca Viva now**, and select the board's port, usually **`USB JTAG/serial debug unit`** (ESP32-S3/S3/C6) or **`CP210x` / `CH340`** (classic ESP32 DevKit).
 
 <p align="center">
-  <img src="docs/assets/port-picker-win.svg" alt="Selecting the ESP32 COM port in Chrome or Edge" width="420" />
+  <img src="Cerca-Viva/docs/assets/port-picker-win.svg" alt="Selecting the ESP32 COM port in Chrome or Edge" width="420" />
 </p>
 
 If you are not sure which port belongs to the board, unplug the ESP32, click Install to see the existing list, close the dialog, plug it back in, and choose the new port that appears (or check Windows *Device Manager → Ports (COM & LPT)*).
@@ -103,7 +103,7 @@ Click **Connect**, then **Install Cerca Viva**, and wait about **15 seconds** fo
 ### 4. Configure Wi-Fi and Static IP
 
 <p align="center">
-  <img src="docs/assets/setup-phone-flow.svg" alt="Configuring Wi-Fi from a smartphone" width="600" />
+  <img src="Cerca-Viva/docs/assets/setup-phone-flow.svg" alt="Configuring Wi-Fi from a smartphone" width="600" />
 </p>
 
 1. Power the ESP32 (a regular USB phone charger or your router's USB port works fine). The status LED will blink slowly.
@@ -118,7 +118,7 @@ Click **Connect**, then **Install Cerca Viva**, and wait about **15 seconds** fo
 
 ### 5. Point your DNS to Cerca Viva
 
-Replace `192.168.1.53` below with the Static IP you chose (DNS port `53`). You can also use the interactive IP generator on the [Web Installer page](https://celobytes.github.io/Cerca Viva/#dns-guide-section).
+Replace `192.168.1.53` below with the Static IP you chose (DNS port `53`). You can also use the interactive IP generator on the [Web Installer page](Cerca-Viva/docs/index.html#dns-guide-section).
 
 #### Router (recommended, covers the whole home)
 
@@ -171,7 +171,7 @@ Some ISP-provided routers lock DHCP DNS settings. If yours does, set DNS directl
 
 ## Supported boards
 
-Any ESP32 family board with **Wi-Fi and at least 4 MB of Flash** (4 MB, 8 MB, or 16 MB) is supported. The [Web Installer](https://celobytes.github.io/Cerca Viva/) detects your chip automatically and flashes the matching binary.
+Any ESP32 family board with **Wi-Fi and at least 4 MB of Flash** (4 MB, 8 MB, or 16 MB) is supported. The [Web Installer](Cerca-Viva/docs/index.html) detects your chip automatically and flashes the matching binary.
 
 | Chip family | Example boards | <kbd>BOOT</kbd> (Factory Reset 5s) | Default status LED |
 | :--- | :--- | :--- | :--- |
@@ -187,7 +187,7 @@ Any ESP32 family board with **Wi-Fi and at least 4 MB of Flash** (4 MB, 8 MB, or
 Reference layout using an **ESP32 DevKitC v4**:
 
 <p align="center">
-  <img src="docs/assets/esp32-board.svg" alt="ESP32-S3 Super Mini board diagram" width="420" />
+  <img src="Cerca-Viva/docs/assets/esp32-board.svg" alt="ESP32-S3 Super Mini board diagram" width="420" />
 </p>
 
 1. **Duas portas USB-C:** connect to your PC with a USB data cable
@@ -234,7 +234,7 @@ While the board is powered on, hold <kbd>BOOT</kbd> (`GPIO 0` on ESP32/S2/S3, `G
 
 Only the official **esp32 by Espressif Systems** board package is needed.
 
-1. Open `AdViva.ino` in **Arduino IDE** (the sketch folder must be named `AdViva`).
+1. Open `AdBlock.ino` in **Arduino IDE** (the sketch folder must contain `AdBlock.ino`).
 2. Under **Tools**, configure:
    - **Board:** your target (`ESP32 Dev Module`, `ESP32C3 Dev Module`, `ESP32S2 Dev Module`, `ESP32S3 Dev Module`, or `ESP32C6 Dev Module`)
    - **USB CDC On Boot:** `Enabled` *(for native-USB chips: C3, S2, S3, C6)*
@@ -246,6 +246,7 @@ Only the official **esp32 by Espressif Systems** board package is needed.
 To rebuild all 5 chip binaries for GitHub Pages after code changes, run `build-web-installer.bat` on Windows.
 
 </details>
+
 
 
 
