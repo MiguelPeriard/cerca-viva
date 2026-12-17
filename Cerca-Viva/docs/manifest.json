@@ -19,13 +19,13 @@
                                          "offset":  57344
                                      },
                                      {
-                                         "path":  "firmware/esp32/cercaviva.bin",
+                                         "path":  "firmware/esp32/daumblock.bin",
                                          "offset":  65536
                                      }
                                  ]
                    },
                    {
-                       "chipFamily":  "ESP32-S3",
+                       "chipFamily":  "ESP32-C3",
                        "parts":  [
                                      {
                                          "path":  "firmware/esp32c3/bootloader.bin",
@@ -40,7 +40,7 @@
                                          "offset":  57344
                                      },
                                      {
-                                         "path":  "firmware/esp32c3/cercaviva.bin",
+                                         "path":  "firmware/esp32c3/daumblock.bin",
                                          "offset":  65536
                                      }
                                  ]
@@ -61,7 +61,7 @@
                                          "offset":  57344
                                      },
                                      {
-                                         "path":  "firmware/esp32s2/cercaviva.bin",
+                                         "path":  "firmware/esp32s2/daumblock.bin",
                                          "offset":  65536
                                      }
                                  ]
@@ -82,7 +82,7 @@
                                          "offset":  57344
                                      },
                                      {
-                                         "path":  "firmware/esp32s3/cercaviva.bin",
+                                         "path":  "firmware/esp32s3/daumblock.bin",
                                          "offset":  65536
                                      }
                                  ]
@@ -103,7 +103,7 @@
                                          "offset":  57344
                                      },
                                      {
-                                         "path":  "firmware/esp32c6/cercaviva.bin",
+                                         "path":  "firmware/esp32c6/daumblock.bin",
                                          "offset":  65536
                                      }
                                  ]
@@ -111,4 +111,6 @@
                ],
     "copyright":  "©Miguel de Sousa Periard."
 }
+
+
 
