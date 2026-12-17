@@ -1,4 +1,4 @@
-﻿<!-- ©Miguel de Sousa Periard. -->
+<!-- ©Miguel de Sousa Periard. -->
 <div align="center">
 
 <p>
@@ -23,7 +23,7 @@
 <br>
 
 <p>
-  <a href="Cerca-Viva/docs/index.html">
+  <a href="https://cdn.jsdelivr.net/gh/MiguelPeriard/cerca-viva@main/Cerca-Viva/docs/index.html">
     <img src="Cerca-Viva/docs/assets/cta-installer-en.svg" alt="Open Web Installer" width="248">
   </a>
 </p>
@@ -80,7 +80,7 @@ Every device on your network sends DNS queries to the ESP32 on port `53`. Vivaed
 
 ## Setup
 
-Steps 1 to 3 happen on a computer using **Google Chrome** or **Microsoft Edge** at [celobytes.github.io/Cerca Viva](Cerca-Viva/docs/index.html). Steps 4 and 5 can be done from your phone or PC.
+Steps 1 to 3 happen on a computer using **Google Chrome** or **Microsoft Edge** at [miguelperiard.github.io/cerca-viva/Cerca-Viva/docs/](https://cdn.jsdelivr.net/gh/MiguelPeriard/cerca-viva@main/Cerca-Viva/docs/index.html). Steps 4 and 5 can be done from your phone or PC.
 
 ### 1. Connect the board
 
@@ -88,7 +88,7 @@ Plug your ESP32 into your computer using a **USB data cable**. Charge-only cable
 
 ### 2. Pick the serial port
 
-Open [Cerca-Viva/docs/index.html](Cerca-Viva/docs/index.html) in Chrome or Edge, click **Install Cerca Viva now**, and select the board's port, usually **`USB JTAG/serial debug unit`** (ESP32-S3/S3/C6) or **`CP210x` / `CH340`** (classic ESP32 DevKit).
+Open [https://cdn.jsdelivr.net/gh/MiguelPeriard/cerca-viva@main/Cerca-Viva/docs/index.html](https://cdn.jsdelivr.net/gh/MiguelPeriard/cerca-viva@main/Cerca-Viva/docs/index.html) in Chrome or Edge, click **Install Cerca Viva now**, and select the board's port, usually **`USB JTAG/serial debug unit`** (ESP32-S3/S3/C6) or **`CP210x` / `CH340`** (classic ESP32 DevKit).
 
 <p align="center">
   <img src="Cerca-Viva/docs/assets/port-picker-win.svg" alt="Selecting the ESP32 COM port in Chrome or Edge" width="420" />
@@ -118,7 +118,7 @@ Click **Connect**, then **Install Cerca Viva**, and wait about **15 seconds** fo
 
 ### 5. Point your DNS to Cerca Viva
 
-Replace `192.168.1.53` below with the Static IP you chose (DNS port `53`). You can also use the interactive IP generator on the [Web Installer page](Cerca-Viva/docs/index.html#dns-guide-section).
+Replace `192.168.1.53` below with the Static IP you chose (DNS port `53`). You can also use the interactive IP generator on the [Web Installer page](https://cdn.jsdelivr.net/gh/MiguelPeriard/cerca-viva@main/Cerca-Viva/docs/index.html#dns-guide-section).
 
 #### Router (recommended, covers the whole home)
 
@@ -171,7 +171,7 @@ Some ISP-provided routers lock DHCP DNS settings. If yours does, set DNS directl
 
 ## Supported boards
 
-Any ESP32 family board with **Wi-Fi and at least 4 MB of Flash** (4 MB, 8 MB, or 16 MB) is supported. The [Web Installer](Cerca-Viva/docs/index.html) detects your chip automatically and flashes the matching binary.
+Any ESP32 family board with **Wi-Fi and at least 4 MB of Flash** (4 MB, 8 MB, or 16 MB) is supported. The [Web Installer](https://cdn.jsdelivr.net/gh/MiguelPeriard/cerca-viva@main/Cerca-Viva/docs/index.html) detects your chip automatically and flashes the matching binary.
 
 | Chip family | Example boards | <kbd>BOOT</kbd> (Factory Reset 5s) | Default status LED |
 | :--- | :--- | :--- | :--- |
