@@ -1,0 +1,63 @@
+<!-- ©Miguel de Sousa Periard. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 220" width="660" height="220">
+  <defs>
+    <filter id="cardSh" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#1677d2" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <rect width="660" height="220" rx="20" fill="#f5f9ff"/>
+
+  <!-- Card 1: ESP32-S3 Powered & Emitting Setup Wi-Fi -->
+  <g filter="url(#cardSh)">
+    <rect x="24" y="24" width="166" height="172" rx="16" fill="#ffffff" stroke="#cfe3f7" stroke-width="1.5"/>
+  </g>
+  <rect x="85" y="42" width="44" height="72" rx="6" fill="#1e2722" stroke="#47594e" stroke-width="1.5"/>
+  <rect x="99" y="36" width="16" height="10" rx="2" fill="#cbd5e1"/>
+  <rect x="97" y="68" width="20" height="20" rx="2" fill="#101412" stroke="#2f8fe8" stroke-width="1.2"/>
+  <circle cx="94" cy="102" r="3" fill="#38bdf8"/>
+  <!-- Wi-Fi Arcs -->
+  <path d="M138 72 q12 10 0 20" fill="none" stroke="#2f8fe8" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M146 65 q18 17 0 34" fill="none" stroke="#2f8fe8" stroke-width="2.5" stroke-linecap="round" opacity="0.7"/>
+  <rect x="44" y="132" width="126" height="26" rx="8" fill="#e5f2ff"/>
+  <text x="107" y="149" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="800" fill="#12508f">Cerca Viva-Setup</text>
+  <text x="107" y="176" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#526b83">Wi-Fi ESP32</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <path d="M198 110 h34" stroke="#1677d2" stroke-width="3" stroke-linecap="round"/>
+  <polyline points="224,102 234,110 224,118" fill="none" stroke="#1677d2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Card 2: Smartphone configuring 192.168.4.1 -->
+  <g filter="url(#cardSh)">
+    <rect x="242" y="24" width="176" height="172" rx="16" fill="#ffffff" stroke="#cfe3f7" stroke-width="1.5"/>
+  </g>
+  <!-- Phone -->
+  <rect x="292" y="36" width="76" height="132" rx="12" fill="#1f2933" stroke="#475569" stroke-width="1.5"/>
+  <rect x="297" y="45" width="66" height="114" rx="7" fill="#ffffff"/>
+  <rect x="303" y="52" width="54" height="16" rx="4" fill="#e5f2ff"/>
+  <text x="330" y="63" text-anchor="middle" font-family="monospace" font-size="8.2" font-weight="800" fill="#12508f">192.168.4.1</text>
+  <!-- Shield inside phone -->
+  <path d="M330 78 l18 7 v14 c0 12 -8 21 -18 25 c-10 -4 -18 -13 -18 -25 v-14 z" fill="#2f8fe8"/>
+  <polyline points="322,100 328,106 339,94" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="308" y="132" width="44" height="14" rx="4" fill="#1677d2"/>
+  <text x="330" y="142" text-anchor="middle" font-family="sans-serif" font-size="8" font-weight="800" fill="#fff">IP FIXO OK</text>
+  <text x="330" y="185" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#526b83">http://192.168.4.1</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <path d="M426 110 h34" stroke="#1677d2" stroke-width="3" stroke-linecap="round"/>
+  <polyline points="452,102 462,110 452,118" fill="none" stroke="#1677d2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Card 3: Home Router Protected 24/7 -->
+  <g filter="url(#cardSh)">
+    <rect x="470" y="24" width="166" height="172" rx="16" fill="#ffffff" stroke="#cfe3f7" stroke-width="1.5"/>
+  </g>
+  <!-- Router -->
+  <line x1="518" y1="60" x2="514" y2="96" stroke="#334155" stroke-width="4" stroke-linecap="round"/>
+  <line x1="588" y1="60" x2="592" y2="96" stroke="#334155" stroke-width="4" stroke-linecap="round"/>
+  <rect x="502" y="96" width="102" height="32" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+  <circle cx="520" cy="112" r="4" fill="#2f8fe8"/>
+  <circle cx="534" cy="112" r="4" fill="#5cb9ef"/>
+  <circle cx="548" cy="112" r="4" fill="#1677d2"/>
+  <rect x="492" y="142" width="122" height="24" rx="8" fill="#e5f2ff"/>
+  <text x="553" y="158" text-anchor="middle" font-family="monospace" font-size="10.5" font-weight="800" fill="#12508f">DNS: 192.168.1.53</text>
+  <text x="553" y="182" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#526b83">Port 53 • 24/7</text>
+</svg>

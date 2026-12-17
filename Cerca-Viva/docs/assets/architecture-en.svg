@@ -1,0 +1,78 @@
+﻿<!-- ©Miguel de Sousa Periard. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 216" width="760" height="216" fill="none">
+  <defs>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#1F6FEB" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+
+  <rect width="760" height="216" rx="18" fill="#f5fbf5" stroke="#dcecd9" stroke-width="1"/>
+
+  <!-- Node 1: Home Devices -->
+  <g filter="url(#sh)">
+    <rect x="24" y="54" width="176" height="108" rx="14" fill="#ffffff" stroke="#d5ead6" stroke-width="1.5"/>
+  </g>
+  <rect x="44" y="72" width="32" height="32" rx="8" fill="#eaf5eb"/>
+  <!-- Minimalist devices icon -->
+  <rect x="52" y="80" width="16" height="11" rx="2" stroke="#1F6FEB" stroke-width="1.8"/>
+  <path d="M56 95h8" stroke="#1F6FEB" stroke-width="1.8" stroke-linecap="round"/>
+  <text x="44" y="124" font-family="Plus Jakarta Sans, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13.5" font-weight="700" fill="#0A2A4D">Home Devices</text>
+  <text x="44" y="143" font-family="Plus Jakarta Sans, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11.5" font-weight="500" fill="#58685e">Phones, PCs, Smart TVs</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <path d="M206 108h54" stroke="#5a9660" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M253 102l7 6-7 6" stroke="#5a9660" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="233" y="96" text-anchor="middle" font-family="Plus Jakarta Sans, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="10.5" font-weight="600" fill="#1F6FEB">DNS :53</text>
+
+  <!-- Node 2: ESP32 Cerca Viva -->
+  <g filter="url(#sh)">
+    <rect x="268" y="38" width="212" height="140" rx="16" fill="#ffffff" stroke="#03ADFB" stroke-width="2"/>
+  </g>
+  <rect x="288" y="56" width="34" height="34" rx="9" fill="#1F6FEB"/>
+  <!-- Minimalist shield check icon -->
+  <path d="M305 64l8 3.2v5.8c0 5.2-3.4 9.2-8 10.8-4.6-1.6-8-5.6-8-10.8v-5.8l8-3.2z" stroke="#ffffff" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M301.8 73.5l2.2 2.2 4.4-4.4" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="332" y="72" font-family="Plus Jakarta Sans, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14" font-weight="800" fill="#0A2A4D">Cerca Viva</text>
+  <text x="332" y="88" font-family="Plus Jakarta Sans, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" font-weight="600" fill="#1F6FEB">ESP32 on your LAN</text>
+
+  <rect x="288" y="106" width="172" height="24" rx="6" fill="#f1f7f2"/>
+  <text x="298" y="122" font-family="monospace" font-size="10.5" font-weight="700" fill="#2b4c2f">16 KB RAM Bloom Filter</text>
+  <rect x="288" y="136" width="172" height="24" rx="6" fill="#f1f7f2"/>
+  <text x="298" y="152" font-family="monospace" font-size="10.5" font-weight="700" fill="#2b4c2f">Up to 96k 64-bit Hashes</text>
+
+  <!-- Branch arrows from Node 2 -->
+  <!-- Top branch: Vivaed -->
+  <path d="M486 84 C512 84, 512 64, 540 64" stroke="#c85a5a" stroke-width="2" stroke-linecap="round"/>
+  <path d="M534 59l6 5-6 5" stroke="#c85a5a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="513" y="54" text-anchor="middle" font-family="Plus Jakarta Sans, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="10" font-weight="700" fill="#b44343">Match</text>
+
+  <!-- Bottom branch: Clean -->
+  <path d="M486 132 C512 132, 512 152, 540 152" stroke="#5a9660" stroke-width="2" stroke-linecap="round"/>
+  <path d="M534 147l6 5-6 5" stroke="#5a9660" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="513" y="170" text-anchor="middle" font-family="Plus Jakarta Sans, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="10" font-weight="700" fill="#1F6FEB">Clean</text>
+
+  <!-- Node 3A: Vivaed -->
+  <g filter="url(#sh)">
+    <rect x="548" y="28" width="188" height="72" rx="13" fill="#ffffff" stroke="#eccbcb" stroke-width="1.5"/>
+  </g>
+  <circle cx="574" cy="64" r="12" fill="#fdeeee"/>
+  <path d="M569.5 59.5l9 9m0-9l-9 9" stroke="#b44343" stroke-width="2" stroke-linecap="round"/>
+  <text x="596" y="60" font-family="Plus Jakarta Sans, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#0A2A4D">Vivaed (0.0.0.0)</text>
+  <text x="596" y="78" font-family="Plus Jakarta Sans, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" font-weight="500" fill="#6b5c5c">Ads &amp; trackers (&lt; 1 ms)</text>
+
+  <!-- Node 3B: Encrypted DoH -->
+  <g filter="url(#sh)">
+    <rect x="548" y="116" width="188" height="72" rx="13" fill="#ffffff" stroke="#d5ead6" stroke-width="1.5"/>
+  </g>
+  <circle cx="574" cy="152" r="12" fill="#eaf5eb"/>
+  <rect x="569" y="151" width="10" height="7.5" rx="1.5" stroke="#1F6FEB" stroke-width="1.7"/>
+  <path d="M571 151v-2.2a3 3 0 0 1 6 0V151" stroke="#1F6FEB" stroke-width="1.7" stroke-linecap="round"/>
+  <text x="596" y="148" font-family="Plus Jakarta Sans, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#0A2A4D">Encrypted DoH</text>
+  <text x="596" y="166" font-family="Plus Jakarta Sans, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" font-weight="500" fill="#58685e">AdGuard, Quad9, custom</text>
+</svg>
+
+
+
+
+
+
