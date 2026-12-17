@@ -537,7 +537,7 @@ footer{text-align:center;color:var(--muted);font-size:13px;margin-top:40px;paddi
               <div style="font-size:12.5px;color:var(--muted)" id="t-prev-s">14.280 anÃºncios e rastreadores bloqueados em 9 dispositivos</div>
             </div>
           </div>
-          <span class="code">ESP32-S3 &middot; 4 MB</span>
+          <span class="code">ESP32 DevKitC v4 &middot; 4 MB</span>
         </div>
         <div class="mock-kpis">
           <div class="mock-kpi"><small id="t-pk1">Consultas DNS</small><strong>62.410</strong></div>
@@ -601,7 +601,7 @@ footer{text-align:center;color:var(--muted);font-size:13px;margin-top:40px;paddi
 
     <div class="chip-list">
       <span class="chip-pill">ESP32 <small>WROOM / DevKit / NodeMCU</small></span>
-      <span class="chip-pill">ESP32-S3 <small>Super Mini / DevKit</small></span>
+      <span class="chip-pill">ESP32-C3 <small>Super Mini / DevKit</small></span>
       <span class="chip-pill">ESP32-S3 <small>DevKit / Super Mini / Zero</small></span>
       <span class="chip-pill">ESP32-S2 <small>Mini / DevKit</small></span>
       <span class="chip-pill">ESP32-C6 <small>Wi-Fi 6 / DevKit</small></span>
@@ -645,7 +645,7 @@ footer{text-align:center;color:var(--muted);font-size:13px;margin-top:40px;paddi
       <div class="port-guide-grid">
         <img src="assets/port-picker-win.svg" alt="Exemplo de seleÃ§Ã£o da porta COM do ESP32-S3">
         <div>
-          <p id="t-port-g1">Quando clicar em instalar, o navegador pode listar portas Bluetooth ou de sistema. Escolha a porta da sua placa, geralmente <span class="code">USB JTAG/serial debug unit</span> (ESP32-S3/S3/C6) ou <span class="code">CP210x / CH340</span> (ESP32 DevKit padrÃ£o), e clique em <strong>Conectar</strong>.</p>
+          <p id="t-port-g1">Quando clicar em instalar, o navegador pode listar portas Bluetooth ou de sistema. Escolha a porta da sua placa, geralmente <span class="code">USB JTAG/serial debug unit</span> (ESP32-S3/C6) ou <span class="code">CP210x / CH340</span> (ESP32 DevKit padrÃ£o), e clique em <strong>Conectar</strong>.</p>
           <ul class="list-clean">
             <li id="t-port-g2"><strong>Na dÃºvida:</strong> desconecte o cabo, clique em Instalar para ver as portas existentes, feche, plugue o cabo de novo e escolha a <strong>porta nova que apareceu</strong>.</li>
             <li id="t-port-g3"><strong>Gerenciador de Dispositivos:</strong> aperte Windows + X â†’ <em>Gerenciador de Dispositivos</em> â†’ abra <strong>Portas (COM e LPT)</strong> e confira se aparece <em>USB JTAG/serial</em>, <em>CP210x</em> ou <em>CH340</em>.</li>
@@ -872,7 +872,7 @@ const I18N = {
     't-flash-chk-t':'Requisitos mÃ­nimos de hardware',
     't-flash-chk-d':'Qualquer placa da famÃ­lia <strong>ESP32 com Wi-Fi e 4 MB ou mais de Flash</strong> (4 MB, 8 MB ou 16 MB). NÃ£o compatÃ­vel com ESP8266, ESP32-H2 (sem Wi-Fi) ou mÃ³dulos de 2 MB. O diagrama acima mostra uma ESP32 DevKitC v4 como referÃªncia.',
     't-port-acc-sum':'Como identificar a porta certa no Windows (e o que fazer se der erro)',
-    't-port-g1':'Quando clicar em instalar, o navegador pode listar portas Bluetooth ou de sistema. Escolha a porta da sua placa, geralmente <span class="code">USB JTAG/serial debug unit</span> (ESP32-S3/S3/C6) ou <span class="code">CP210x / CH340</span> (ESP32 DevKit padrÃ£o), e clique em <strong>Conectar</strong>.',
+    't-port-g1':'Quando clicar em instalar, o navegador pode listar portas Bluetooth ou de sistema. Escolha a porta da sua placa, geralmente <span class="code">USB JTAG/serial debug unit</span> (ESP32-S3/C6) ou <span class="code">CP210x / CH340</span> (ESP32 DevKit padrÃ£o), e clique em <strong>Conectar</strong>.',
     't-port-g2':'<strong>Na dÃºvida:</strong> desconecte o cabo, clique em Instalar para ver as portas existentes, feche, plugue o cabo de novo e escolha a <strong>porta nova que apareceu</strong>.',
     't-port-g3':'<strong>Gerenciador de Dispositivos:</strong> aperte Windows + X â†’ <em>Gerenciador de Dispositivos</em> â†’ abra <strong>Portas (COM e LPT)</strong> e confira se aparece <em>USB JTAG/serial</em>, <em>CP210x</em> ou <em>CH340</em>.',
     't-port-g4':'<strong>Se nÃ£o abrir a porta:</strong> feche Arduino IDE ou Monitor Serial, troque para outro cabo USB de dados (cabos sÃ³ de carga nÃ£o funcionam) ou teste outra porta USB.',
@@ -963,7 +963,7 @@ const I18N = {
     't-flash-chk-t':'Minimum hardware requirements',
     't-flash-chk-d':'Any <strong>ESP32 family board with Wi-Fi and 4 MB+ Flash</strong> (4 MB, 8 MB, or 16 MB). Not compatible with ESP8266, ESP32-H2 (no Wi-Fi), or 2 MB modules. The diagram above shows an ESP32 DevKitC v4 as a reference.',
     't-port-acc-sum':'How to pick the right port on Windows (and fix errors)',
-    't-port-g1':'When you click Install, your browser may list Bluetooth or system ports. Choose your board port, usually <span class="code">USB JTAG/serial debug unit</span> (ESP32-S3/S3/C6) or <span class="code">CP210x / CH340</span> (standard ESP32 DevKit), and click <strong>Connect</strong>.',
+    't-port-g1':'When you click Install, your browser may list Bluetooth or system ports. Choose your board port, usually <span class="code">USB JTAG/serial debug unit</span> (ESP32-S3/C6) or <span class="code">CP210x / CH340</span> (standard ESP32 DevKit), and click <strong>Connect</strong>.',
     't-port-g2':'<strong>If unsure:</strong> unplug the cable, click Install to see existing ports, close it, plug the cable back in, and pick the <strong>newly added port</strong>.',
     't-port-g3':'<strong>Device Manager:</strong> press Win + X â†’ <em>Device Manager</em> â†’ expand <strong>Ports (COM &amp; LPT)</strong> and verify <em>USB JTAG/serial</em>, <em>CP210x</em>, or <em>CH340</em>.',
     't-port-g4':'<strong>If port fails to open:</strong> close Arduino IDE or any Serial Monitor, try a verified USB data cable (charge-only cables do not work), or switch USB ports.',
