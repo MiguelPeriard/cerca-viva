@@ -1,4 +1,4 @@
-﻿// ©Miguel de Sousa Periard.
+// ©Miguel de Sousa Periard.
 #pragma once
 
 #include <Arduino.h>
@@ -325,7 +325,7 @@ inline void handleDashboard() {
 
   out += "\"totalQueries\":" + String(gStats.data.totalQueries) + ",";
   out += "\"blockedQueries\":" + String(gStats.data.blockedQueries) + ",";
-  out += "\"blockedPct\":" + String(gStats.getVivaedPercent(), 2) + ",";
+  out += "\"blockedPct\":" + String(gStats.getBlockedPercent(), 2) + ",";
   out += "\"avgLatencyMs\":" + String(gStats.getAvgLatencyMs(), 2) + ",";
   out += "\"cacheHitPct\":" + String(gStats.getCacheHitPercent(), 2) + ",";
 
@@ -344,8 +344,8 @@ inline void handleDashboard() {
 
   out += "\"hourlyAllowed\":[";
   for (int i = 0; i < 24; i++) { if (i > 0) out += ","; out += String(gStats.data.hourlyAllowed[i]); }
-  out += "],\"hourlyVivaed\":[";
-  for (int i = 0; i < 24; i++) { if (i > 0) out += ","; out += String(gStats.data.hourlyVivaed[i]); }
+  out += "],\"hourlyBlocked\":[";
+  for (int i = 0; i < 24; i++) { if (i > 0) out += ","; out += String(gStats.data.hourlyBlocked[i]); }
   out += "],";
 
   DailyStatEntry sortedD[MAX_HISTORY_DAYS];
@@ -363,9 +363,9 @@ inline void handleDashboard() {
   out += "],";
 
   TopDomainEntry sortedB[TOP_TABLE_SIZE];
-  memcpy(sortedB, gStats.topVivaed, sizeof(sortedB));
+  memcpy(sortedB, gStats.topBlocked, sizeof(sortedB));
   std::sort(sortedB, sortedB + TOP_TABLE_SIZE, [](const TopDomainEntry &a, const TopDomainEntry &b) { return a.count > b.count; });
-  out += "\"topVivaed\":[";
+  out += "\"topBlocked\":[";
   bool first = true;
   for (int i = 0; i < TOP_REPORT_COUNT && sortedB[i].count > 0; i++) {
     if (!first) out += ",";
@@ -557,7 +557,7 @@ inline void handleListAdd() {
       return;
     }
   }
-  VivalistSource &dst = gConfig.lists[gConfig.listCount++];
+  BlocklistSource &dst = gConfig.lists[gConfig.listCount++];
   safeStrCopy(dst.name, name.c_str(), sizeof(dst.name));
   safeStrCopy(dst.url, url.c_str(), sizeof(dst.url));
   dst.enabled = true;
