@@ -1,4 +1,4 @@
-﻿{
+{
     "name":  "Cerca Viva — Whole-Home ESP32 DNS AdBlocker",
     "version":  "3.2.0",
     "new_install_prompt_erase":  false,
@@ -19,7 +19,7 @@
                                          "offset":  57344
                                      },
                                      {
-                                         "path":  "firmware/esp32/daumblock.bin",
+                                         "path":  "firmware/esp32/cercaviva.bin",
                                          "offset":  65536
                                      }
                                  ]
@@ -40,7 +40,7 @@
                                          "offset":  57344
                                      },
                                      {
-                                         "path":  "firmware/esp32c3/daumblock.bin",
+                                         "path":  "firmware/esp32c3/cercaviva.bin",
                                          "offset":  65536
                                      }
                                  ]
@@ -61,7 +61,7 @@
                                          "offset":  57344
                                      },
                                      {
-                                         "path":  "firmware/esp32s2/daumblock.bin",
+                                         "path":  "firmware/esp32s2/cercaviva.bin",
                                          "offset":  65536
                                      }
                                  ]
@@ -82,7 +82,7 @@
                                          "offset":  57344
                                      },
                                      {
-                                         "path":  "firmware/esp32s3/daumblock.bin",
+                                         "path":  "firmware/esp32s3/cercaviva.bin",
                                          "offset":  65536
                                      }
                                  ]
@@ -103,7 +103,7 @@
                                          "offset":  57344
                                      },
                                      {
-                                         "path":  "firmware/esp32c6/daumblock.bin",
+                                         "path":  "firmware/esp32c6/cercaviva.bin",
                                          "offset":  65536
                                      }
                                  ]
