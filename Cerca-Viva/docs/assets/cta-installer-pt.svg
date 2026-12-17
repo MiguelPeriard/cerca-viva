@@ -1,12 +1,12 @@
-﻿<!-- ©Miguel de Sousa Periard. -->
+<!-- ©Miguel de Sousa Periard. -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 48" width="256" height="48" fill="none">
   <defs>
     <linearGradient id="btnBgPt" x1="0" y1="0" x2="256" y2="48" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#1F6FEB"/>
-      <stop offset="100%" stop-color="#03ADFB"/>
+      <stop offset="100%" stop-color="#2F8FE8"/>
     </linearGradient>
   </defs>
-  <rect x="0.5" y="0.5" width="255" height="47" rx="11" fill="url(#btnBgPt)" stroke="#386c3e" stroke-opacity="0.45"/>
+  <rect x="0.5" y="0.5" width="255" height="47" rx="11" fill="url(#btnBgPt)" stroke="#1677D2" stroke-opacity="0.45"/>
   <rect x="1.5" y="1.5" width="253" height="45" rx="10" stroke="#ffffff" stroke-opacity="0.14"/>
   <g stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
     <path d="M31 18v10"/>
