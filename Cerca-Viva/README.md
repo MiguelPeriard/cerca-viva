@@ -187,15 +187,16 @@ Qualquer placa da família ESP32 com **Wi-Fi e pelo menos 4 MB de Flash** (4 MB,
 Referência de layout usando uma **ESP32 DevKitC v4**:
 
 <p align="center">
-  <img src="Cerca-Viva/docs/assets/esp32-board.svg" alt="Diagrama da placa ESP32 DevKitC v4" width="420" />
+  <img src="Cerca-Viva/docs/assets/esp32-board.svg?v=board-corrected" alt="Diagrama da placa ESP32 DevKitC v4 com componentes numerados" width="420" />
 </p>
 
-1. **Porta Micro-USB:** conecta ao PC com um cabo USB de dados
-2. **Antena Wi-Fi 2.4 GHz**
-3. **Botão <kbd>BOOT</kbd>:** segure por 5 segundos ligado para reset de fábrica
-4. **Botão <kbd>RST</kbd> / <kbd>EN</kbd>:** reinicia a placa
-5. **Chip ESP32 / C3 / S2 / S3 / C6** (4 MB+ Flash)
-6. **LED de status:** pisca durante o setup, sincronização de listas e bloqueios
+1. **Porta Micro-USB:** energia e gravação
+2. **Antena Wi-Fi 2.4 GHz integrada**
+3. **Botão BOOT / GPIO 0**
+4. **Botão EN / RST:** reinicia a placa
+5. **Módulo ESP32-WROOM**
+6. **Regulador de tensão**
+7. **LED de status GPIO 2**
 
 ---
 
