@@ -187,7 +187,7 @@ Qualquer placa da família ESP32 com **Wi-Fi e pelo menos 4 MB de Flash** (4 MB,
 Referência de layout usando uma **ESP32 DevKitC v4**:
 
 <p align="center">
-  <img src="Cerca-Viva/docs/assets/esp32-board.svg?v=board-corrected" alt="Diagrama da placa ESP32 DevKitC v4 com componentes numerados" width="420" />
+  <img src="Cerca-Viva/docs/assets/esp32-board.svg?v=board-corrected?v=board-corrected" alt="Diagrama da placa ESP32 DevKitC v4 com componentes numerados" width="420" />
 </p>
 
 1. **Porta Micro-USB:** energia e gravação
