@@ -1,0 +1,5 @@
+# ©Miguel de Sousa Periard.
+User-agent: *
+Allow: /
+
+Sitemap: https://miguelperiard.github.io/cerca-viva/Cerca-Viva/docs/sitemap.xml
